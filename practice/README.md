@@ -7,7 +7,7 @@
 ## 内容与交互
 
 - 中文主题介绍，以及“课前学习”和“主动回忆”两个入口。
-- 可收起的三语场景对话、语法笔记、动词变位、名词阴阳性与常用句式。
+- 三语场景对话、语法笔记、动词变位、名词阴阳性与常用句式共用同一阅读布局；左侧选择栏目，右侧显示当前栏目的目录。正文仍保留原有内容及收起交互。
 - 课前学习顶部可搜索五个栏目的全部内容，支持中文、西语、英文和省略元音重音；结果显示出处，可展开对应栏目并定位条目。
 - 动词原形及六个人称变位可直接点击发音，自复变位按完整词组朗读；点击正在播放的词可停止。
 - 语法说明按两到三个短要点呈现；全部动词统一为六个人称的对照表，原形列配中文，每个动词下方保留西语句子及中文译文。桌面并排展示六个人称；窄屏改为每组三个人称上下排版，单词不拆分，不依赖横向滚动条。
@@ -35,3 +35,104 @@
 本课进度键为 `claro-barcelona-lesson-v2`，记录只在当前浏览器保存，不与个人手账记录合并。不同域名间的旧预览进度不会自动迁移。
 
 这是公开的免费体验样章，没有账号、付款或已购权限核验。正式付费产品的题库和权限应由服务端管理；GitHub 可以继续保存代码，正式服务应选用允许商业应用的托管。
+
+## 2.7.0 阅读布局
+
+保留原有正文、配色和字体。五个栏目的路由是 `#learn/dialogue`、`#learn/grammar`、`#learn/verbs`、`#learn/nouns` 和 `#learn/phrases`；旧的 `#learn/order` 等场景链接继续可用。搜索仍覆盖全部栏目。
+
+- 正文和页脚随整页滚动；两侧导航使用原位 sticky，受文章布局底部约束。
+- 开场区域的底边离开屏幕后，原页头转为浮动白色半透明栏，使用 18px 背景模糊；进入 320ms、退出 120ms，滚动反向时取消退出。原位占位避免正文跳动。
+- 左侧列表独立滚动并隐藏滚动条；仅在边缘有更多内容时显示渐隐和鼠标箭头。导航位置保存在 sessionStorage，`/` 聚焦搜索。
+- 阅读位置按视口高度 20% 的线判断，以 `aria-current="location"` 标记目录。
+- 文章末尾保留开始测试入口，并提供真实 GitHub Issues 反馈链接和按标题显示的前后栏目导航。第一栏目返回主题首页。
+- 1100px 及以下隐藏右侧目录、显示底部导航；740px 及以下同时隐藏左侧列表。底部双入口用原生 `showModal()` 打开透明背景的列表弹层，可点击条目、关闭按钮、外部区域或 Esc 关闭。
+- 尊重 prefers-reduced-motion，关闭平滑滚动和页头、弹层动画。
+
+已通过 47 项原有回归检查及 11 组真实 Chrome 浏览器检查，包含页首、页中、页尾、手机宽度、8 个屏幕宽度、矮窗口边缘提示、导航位置恢复、减少动态效果和测试入口。浏览器脚本位于 `tools/check-layout.cjs`；通过 `PLAYWRIGHT_MODULE` 指定测试环境已有的 Playwright 模块、`CHROME_EXECUTABLE` 指定本机 Chrome、`LAYOUT_SCREENSHOTS` 指定截图目录。产品代码未增加运行依赖或滚动、动画库。
+
+### 本轮修改文件
+
+| 文件 | 修改范围 |
+| --- | --- |
+| `index.html` | 页头原位容器；加载共享布局 CSS / JS；资源版本 2.7.0。 |
+| `topic-app.js` | 五栏目共享布局、左右导航、底部导航与弹层、前后链接及反馈卡片；路由和跨栏目搜索定位。 |
+| `topic-layout.css` | 下列全部布局选择器、响应式规则和动态效果。 |
+| `topic-layout.js` | 页头状态、导航滚动边缘、目录阅读位置、列表会话位置、弹层与键盘操作；切换页面时移除监听器。 |
+| `tests/sync.test.cjs` | 测试环境增加 body / classList 和真实路由切换行为，继续覆盖跨栏目搜索跳转。 |
+| `tools/check-layout.cjs` | 浏览器交互、布局边界与截图检查，不作为产品运行依赖。 |
+| `package.json` | 包版本更新为 0.7.0。 |
+| `README.md` | 使用、验证和本轮文件及选择器完整清单。 |
+
+### 新增或修改的结构与状态选择器
+
+`#content.learning-view`、`body.is-learning`、`.site-header-slot`、`.site-header.is-floating`、`.site-header.is-visible`、`#learn-opening`、`.learn-layout`、`.learn-article`、`.learn-pages`、`.learn-outline`、`.rail-title`、`.page-list-frame`、`.page-list-scroll`、`.list-edge`、`.edge-above`、`.edge-below`、`.outline-scroll`、`.article-end`、`.lesson-help`、`.article-pagination`、`.learn-mobile-bar`、`#mobile-section-name`、`.learn-sheet`、`#learn-sheet-title`、`.sheet-list`、`body.learn-sheet-open`、`.lesson-section[data-learn-page]`、`#noun-masculine`、`#noun-feminine`、`#noun-people`、`[id^="phrase-group-"]`、`.search-target`、`[data-layout-action]`、`[data-section]`、`[data-sheet-link]`、`[aria-current="page"]`、`[aria-current="location"]`、`[data-more-above]`、`[data-more-below]`。原有 `#lesson-search`、`#lesson-query` 与栏目条目锚点接入新布局。
+
+### CSS 选择器完整清单
+
+以下为本轮 `topic-layout.css` 实际规则的完整选择器，包含媒体查询内的选择器；原 `topic.css` 未修改。
+
+```css
+.site-header-slot {}
+.is-learning .site-header {}
+.learning-view {}
+.learn-opening {}
+.learn-layout {}
+.learn-article {}
+.learn-pages, .learn-outline {}
+.rail-title {}
+.page-list-frame {}
+.page-list-scroll, .outline-scroll {}
+.page-list-scroll::-webkit-scrollbar, .outline-scroll::-webkit-scrollbar, .sheet-list::-webkit-scrollbar {}
+.page-list-scroll a, .outline-scroll a {}
+.page-list-scroll a:hover, .outline-scroll a:hover {}
+.page-list-scroll a[aria-current="page"], .outline-scroll a[aria-current="location"] {}
+.outline-scroll a {}
+.page-list-scroll {}
+.page-list-scroll[data-more-above] {}
+.page-list-scroll[data-more-below] {}
+.list-edge {}
+.list-edge svg {}
+.edge-above {}
+.edge-above svg {}
+.edge-below {}
+.page-list-frame[data-more-above] .edge-above, .page-list-frame[data-more-below] .edge-below {}
+.site-header.is-floating {}
+.site-header.is-floating.is-visible {}
+.learning-view :is(.lesson-section, .dialogue-scene, .knowledge-card, tbody[id], .noun-group, .phrases, [tabindex="-1"]) {}
+.learning-view .lesson-section {}
+.article-end {}
+.lesson-help {}
+.lesson-help h3 {}
+.lesson-help a {}
+.lesson-help svg {}
+.article-pagination {}
+.article-pagination a {}
+.article-pagination a:last-child {}
+.article-pagination a:hover {}
+.article-pagination svg {}
+.article-end .lesson-end {}
+.learn-mobile-bar {}
+.learn-sheet {}
+.learn-sheet::backdrop {}
+.learn-sheet[open] {}
+.learn-sheet > header {}
+.learn-sheet h2 {}
+.learn-sheet > header button {}
+.sheet-list {}
+.sheet-list a {}
+.sheet-list a[aria-current] {}
+.learn-sheet-open {}
+.learn-outline {}
+.learn-mobile-bar button {}
+.learn-mobile-bar button + button {}
+.learn-mobile-bar small {}
+.learn-mobile-bar span {}
+.learn-mobile-bar svg {}
+.is-learning .site-footer {}
+.learn-pages {}
+html {}
+.site-header.is-floating, .site-header.is-floating.is-visible, .learn-sheet[open] {}
+.progress-track span, .chevron {}
+```
+
+另有 `@keyframes learn-sheet-enter`；响应式断点为 1100px、740px 和 600px。
