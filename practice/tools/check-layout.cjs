@@ -2,7 +2,7 @@
    PLAYWRIGHT_MODULE=/path/to/playwright CHROME_EXECUTABLE=/path/to/chrome node tools/check-layout.cjs */
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
-const base=process.env.LAYOUT_URL||'http://127.0.0.1:8766/?v=2.7.0';
+const base=process.env.LAYOUT_URL||'http://127.0.0.1:8766/?v=2.7.1';
 const out=process.env.LAYOUT_SCREENSHOTS||path.resolve(__dirname,'../../../../.claro-practice-artifacts/layout-2026-11-29');
 (async()=>{
  fs.mkdirSync(out,{recursive:true});
@@ -17,13 +17,12 @@ const out=process.env.LAYOUT_SCREENSHOTS||path.resolve(__dirname,'../../../../.c
   assert.equal(await page.locator('.learn-pages').evaluate(el=>getComputedStyle(el).position),'sticky');
   assert.equal(await page.locator('.learn-outline').evaluate(el=>getComputedStyle(el).position),'sticky');
   await page.screenshot({path:path.join(out,'top.png')});check('Top: normal-flow clear header; two sticky rails; one current article');
-  const banner=await page.locator('.learn-opening').evaluate(el=>el.getBoundingClientRect().bottom+scrollY);
-  await page.evaluate(y=>scrollTo(0,y-2),banner);await page.waitForTimeout(30);assert.equal(await page.locator('.site-header.is-floating').count(),0);
-  await page.evaluate(y=>scrollTo(0,y+2),banner);await page.waitForTimeout(370);assert.equal(await page.locator('.site-header.is-floating.is-visible').count(),1);
   const panelTop=await page.locator('[data-learn-page="dialogue"]').evaluate(el=>el.getBoundingClientRect().top+scrollY);
-  await page.evaluate(()=>scrollTo(0,0));await page.locator('.site-header.is-floating').waitFor({state:'detached',timeout:1500});
-  assert.equal(await page.locator('[data-learn-page="dialogue"]').evaluate(el=>el.getBoundingClientRect().top+scrollY),panelTop);
-  await page.evaluate(y=>scrollTo(0,y+10),banner);await page.waitForTimeout(40);await page.evaluate(()=>scrollTo(0,0));await page.waitForTimeout(35);await page.evaluate(y=>scrollTo(0,y+10),banner);await page.waitForTimeout(180);assert.equal(await page.locator('.site-header.is-floating.is-visible').count(),1);check('Header threshold, no layout jump, and cancelled exit on downward reversal');
+  await page.evaluate(()=>scrollTo(0,600));await page.waitForTimeout(100);
+  assert.equal(await page.locator('.site-header').evaluate(el=>getComputedStyle(el).position),'static');
+  assert.ok(await page.locator('.site-header').evaluate(el=>el.getBoundingClientRect().bottom<0));
+  await page.evaluate(()=>scrollTo(0,0));
+  assert.equal(await page.locator('[data-learn-page="dialogue"]').evaluate(el=>el.getBoundingClientRect().top+scrollY),panelTop);check('Header scrolls away normally with no floating bar or layout jump');
   await page.locator('.outline-scroll a').nth(1).click();await page.waitForTimeout(370);
   assert.equal(await page.locator('.outline-scroll [aria-current="location"]').innerText(),'从一句夸奖聊起');
   assert.ok(await page.locator('#scene-coffee').evaluate(el=>el.getBoundingClientRect().top>=100));
@@ -31,12 +30,12 @@ const out=process.env.LAYOUT_SCREENSHOTS||path.resolve(__dirname,'../../../../.c
   await page.screenshot({path:path.join(out,'middle.png')});check('Middle: 20% reading line, active outline and unobscured anchor');
   await page.evaluate(()=>scrollTo(0,document.documentElement.scrollHeight));await page.waitForTimeout(100);
   assert.equal(await page.locator('.outline-scroll [aria-current]').innerText(),'认识彼此，聊聊自己');
-  assert.equal(await page.locator('.lesson-help a').getAttribute('href'),'https://github.com/JasmineLXJ/claro-spanish/issues');
+  assert.equal(await page.locator('.lesson-help').count(),0);assert.equal(await page.getByText('还需要帮助？',{exact:true}).count(),0);assert.equal(await page.getByText('反馈问题',{exact:true}).count(),0);
   assert.deepEqual(await page.locator('.article-pagination a').allTextContents(),['主题首页','语法笔记']);
-  await page.screenshot({path:path.join(out,'end.png')});check('End: real help channel, titled previous/next navigation, scrolling footer');
+  await page.screenshot({path:path.join(out,'end.png')});check('End: no help card; titled previous/next navigation and scrolling footer');
   for(const section of ['grammar','verbs','nouns','phrases']){
    await page.locator(`.page-list-scroll a[href="#learn/${section}"]`).click();await page.waitForTimeout(100);
-   assert.equal(await page.locator('[data-learn-page]:visible').getAttribute('data-learn-page'),section);
+   assert.equal(await page.locator('[data-learn-page]:visible').getAttribute('data-learn-page'),section);assert.equal(await page.locator('.lesson-help').count(),0);
    assert.ok(await page.locator('.outline-scroll a').count()>0);assert.equal(await page.locator('.page-list-scroll [aria-current="page"]').getAttribute('href'),'#learn/'+section);
    assert.equal(await page.evaluate(()=>scrollY),0);
   }check('All five learning sections share navigation and their own outline');
@@ -64,8 +63,7 @@ const out=process.env.LAYOUT_SCREENSHOTS||path.resolve(__dirname,'../../../../.c
   await page.locator('[data-layout-action="open-pages"]').click();await page.mouse.click(10,100);await page.waitForTimeout(50);assert.equal(await page.locator('.learn-sheet').evaluate(el=>el.open),false);
   await page.locator('[data-layout-action="open-pages"]').click();await page.locator('.sheet-list a[href="#learn/grammar"]').click();await page.waitForTimeout(100);assert.equal(await page.locator('[data-learn-page]:visible').getAttribute('data-learn-page'),'grammar');check('Tablet/phone navigation; sheet links, close, outside click and Esc');
   await page.emulateMedia({reducedMotion:'reduce'});await page.evaluate(()=>scrollTo(0,500));await page.waitForTimeout(30);
-  assert.equal(await page.locator('.site-header').evaluate(el=>getComputedStyle(el).transitionDuration),'0s');
-  await page.locator('[data-layout-action="open-pages"]').click();assert.equal(await page.locator('.learn-sheet').evaluate(el=>getComputedStyle(el).animationName),'none');await page.keyboard.press('Escape');check('Reduced motion disables header and sheet animations');
+  await page.locator('[data-layout-action="open-pages"]').click();assert.equal(await page.locator('.learn-sheet').evaluate(el=>getComputedStyle(el).animationName),'none');await page.keyboard.press('Escape');check('Reduced motion disables sheet animations');
   await go('learn/order');assert.equal(await page.locator('[data-learn-page]:visible').getAttribute('data-learn-page'),'dialogue');await go('test');assert.equal(await page.locator('.learn-mobile-bar').count(),0);assert.equal(await page.locator('.site-header.is-floating').count(),0);assert.equal(await page.locator('#recall-form').count(),1);check('Legacy scene links and test route remain functional');
   assert.deepEqual(errors,[]);
   const selectors=await page.evaluate(()=>{const found=[];function walk(rules){for(const r of rules){if(r.selectorText)found.push(r.selectorText);if(r.cssRules)walk(r.cssRules);}}for(const sheet of document.styleSheets)if(sheet.href?.includes('topic-layout.css'))walk(sheet.cssRules);return [...new Set(found)];});

@@ -36,17 +36,17 @@
 
 这是公开的免费体验样章，没有账号、付款或已购权限核验。正式付费产品的题库和权限应由服务端管理；GitHub 可以继续保存代码，正式服务应选用允许商业应用的托管。
 
-## 2.7.0 阅读布局
+## 2.7.1 阅读布局
 
 保留原有正文、配色和字体。五个栏目的路由是 `#learn/dialogue`、`#learn/grammar`、`#learn/verbs`、`#learn/nouns` 和 `#learn/phrases`；旧的 `#learn/order` 等场景链接继续可用。搜索仍覆盖全部栏目。
 
 - 正文和页脚随整页滚动；两侧导航使用原位 sticky，受文章布局底部约束。
-- 开场区域的底边离开屏幕后，原页头转为浮动白色半透明栏，使用 18px 背景模糊；进入 320ms、退出 120ms，滚动反向时取消退出。原位占位避免正文跳动。
+- 页头随页面正常滚动离开，不再浮动。
 - 左侧列表独立滚动并隐藏滚动条；仅在边缘有更多内容时显示渐隐和鼠标箭头。导航位置保存在 sessionStorage，`/` 聚焦搜索。
 - 阅读位置按视口高度 20% 的线判断，以 `aria-current="location"` 标记目录。
-- 文章末尾保留开始测试入口，并提供真实 GitHub Issues 反馈链接和按标题显示的前后栏目导航。第一栏目返回主题首页。
+- 文章末尾保留开始测试入口和按标题显示的前后栏目导航。第一栏目返回主题首页；已移除帮助和问题反馈卡片。
 - 1100px 及以下隐藏右侧目录、显示底部导航；740px 及以下同时隐藏左侧列表。底部双入口用原生 `showModal()` 打开透明背景的列表弹层，可点击条目、关闭按钮、外部区域或 Esc 关闭。
-- 尊重 prefers-reduced-motion，关闭平滑滚动和页头、弹层动画。
+- 尊重 prefers-reduced-motion，关闭平滑滚动和弹层动画。
 
 已通过 47 项原有回归检查及 11 组真实 Chrome 浏览器检查，包含页首、页中、页尾、手机宽度、8 个屏幕宽度、矮窗口边缘提示、导航位置恢复、减少动态效果和测试入口。浏览器脚本位于 `tools/check-layout.cjs`；通过 `PLAYWRIGHT_MODULE` 指定测试环境已有的 Playwright 模块、`CHROME_EXECUTABLE` 指定本机 Chrome、`LAYOUT_SCREENSHOTS` 指定截图目录。产品代码未增加运行依赖或滚动、动画库。
 
@@ -54,18 +54,18 @@
 
 | 文件 | 修改范围 |
 | --- | --- |
-| `index.html` | 页头原位容器；加载共享布局 CSS / JS；资源版本 2.7.0。 |
-| `topic-app.js` | 五栏目共享布局、左右导航、底部导航与弹层、前后链接及反馈卡片；路由和跨栏目搜索定位。 |
+| `index.html` | 页头原位容器；加载共享布局 CSS / JS；资源版本 2.7.1。 |
+| `topic-app.js` | 五栏目共享布局、左右导航、底部导航与弹层、前后链接；路由和跨栏目搜索定位。 |
 | `topic-layout.css` | 下列全部布局选择器、响应式规则和动态效果。 |
-| `topic-layout.js` | 页头状态、导航滚动边缘、目录阅读位置、列表会话位置、弹层与键盘操作；切换页面时移除监听器。 |
+| `topic-layout.js` | 导航滚动边缘、目录阅读位置、列表会话位置、弹层与键盘操作；切换页面时移除监听器。 |
 | `tests/sync.test.cjs` | 测试环境增加 body / classList 和真实路由切换行为，继续覆盖跨栏目搜索跳转。 |
 | `tools/check-layout.cjs` | 浏览器交互、布局边界与截图检查，不作为产品运行依赖。 |
-| `package.json` | 包版本更新为 0.7.0。 |
+| `package.json` | 包版本更新为 0.7.1。 |
 | `README.md` | 使用、验证和本轮文件及选择器完整清单。 |
 
 ### 新增或修改的结构与状态选择器
 
-`#content.learning-view`、`body.is-learning`、`.site-header-slot`、`.site-header.is-floating`、`.site-header.is-visible`、`#learn-opening`、`.learn-layout`、`.learn-article`、`.learn-pages`、`.learn-outline`、`.rail-title`、`.page-list-frame`、`.page-list-scroll`、`.list-edge`、`.edge-above`、`.edge-below`、`.outline-scroll`、`.article-end`、`.lesson-help`、`.article-pagination`、`.learn-mobile-bar`、`#mobile-section-name`、`.learn-sheet`、`#learn-sheet-title`、`.sheet-list`、`body.learn-sheet-open`、`.lesson-section[data-learn-page]`、`#noun-masculine`、`#noun-feminine`、`#noun-people`、`[id^="phrase-group-"]`、`.search-target`、`[data-layout-action]`、`[data-section]`、`[data-sheet-link]`、`[aria-current="page"]`、`[aria-current="location"]`、`[data-more-above]`、`[data-more-below]`。原有 `#lesson-search`、`#lesson-query` 与栏目条目锚点接入新布局。
+`#content.learning-view`、`body.is-learning`、`.site-header-slot`、`#learn-opening`、`.learn-layout`、`.learn-article`、`.learn-pages`、`.learn-outline`、`.rail-title`、`.page-list-frame`、`.page-list-scroll`、`.list-edge`、`.edge-above`、`.edge-below`、`.outline-scroll`、`.article-end`、`.article-pagination`、`.learn-mobile-bar`、`#mobile-section-name`、`.learn-sheet`、`#learn-sheet-title`、`.sheet-list`、`body.learn-sheet-open`、`.lesson-section[data-learn-page]`、`#noun-masculine`、`#noun-feminine`、`#noun-people`、`[id^="phrase-group-"]`、`.search-target`、`[data-layout-action]`、`[data-section]`、`[data-sheet-link]`、`[aria-current="page"]`、`[aria-current="location"]`、`[data-more-above]`、`[data-more-below]`。原有 `#lesson-search`、`#lesson-query` 与栏目条目锚点接入新布局。
 
 ### CSS 选择器完整清单
 
@@ -96,15 +96,9 @@
 .edge-above svg {}
 .edge-below {}
 .page-list-frame[data-more-above] .edge-above, .page-list-frame[data-more-below] .edge-below {}
-.site-header.is-floating {}
-.site-header.is-floating.is-visible {}
 .learning-view :is(.lesson-section, .dialogue-scene, .knowledge-card, tbody[id], .noun-group, .phrases, [tabindex="-1"]) {}
 .learning-view .lesson-section {}
 .article-end {}
-.lesson-help {}
-.lesson-help h3 {}
-.lesson-help a {}
-.lesson-help svg {}
 .article-pagination {}
 .article-pagination a {}
 .article-pagination a:last-child {}
@@ -131,7 +125,6 @@
 .is-learning .site-footer {}
 .learn-pages {}
 html {}
-.site-header.is-floating, .site-header.is-floating.is-visible, .learn-sheet[open] {}
 .progress-track span, .chevron {}
 ```
 
