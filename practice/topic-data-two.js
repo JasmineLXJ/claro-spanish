@@ -1932,8 +1932,976 @@
         "意思是“玩得开心”。",
         "祝愿用固定表达 ¡Que lo pases bien!，pases 是虚拟式。"
       ]
+    },
+    {
+      "id": "gaudi-extra-plan-04-0",
+      "zh": "这附近有巴特罗之家和米拉之家。",
+      "answers": [
+        "Por aquí tienes la Casa Batlló y la Casa Milà.",
+        "Por aquí están la Casa Batlló y la Casa Milà",
+        "Por aquí hay la Casa Batlló y la Casa Milà"
+      ],
+      "hint": "{Por} aquí tienes la Casa Batlló y la Casa {Milà}.",
+      "slots": [
+        "Por",
+        "Milà"
+      ],
+      "display": "Por aquí tienes la Casa Batlló y la Casa Milà.",
+      "wordMeaning": "por aquí 表示“这附近”；tienes 在这里相当于“有……可去”。",
+      "grammar": "por aquí 表示“这附近”；tienes 在这里相当于“有……可去”。",
+      "context": "这附近有巴特罗之家和米拉之家。",
+      "explanation": [
+        "意思是“这附近有巴特罗之家和米拉之家”。",
+        "por aquí 表示“这附近”；tienes 在这里相当于“有……可去”。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-batllo-05-0",
+      "zh": "看看那个时段还有没有票。",
+      "answers": [
+        "Mira si hay entradas para esa hora.",
+        "Mira si quedan entradas para esa hora",
+        "Comprueba si hay entradas para esa hora"
+      ],
+      "hint": "{Mira} si hay entradas para esa {hora}.",
+      "slots": [
+        "Mira",
+        "hora"
+      ],
+      "display": "Mira si hay entradas para esa hora.",
+      "wordMeaning": "mira 表示“看看”；si 在这里表示“是否”，不是“如果”。",
+      "grammar": "mira 表示“看看”；si 在这里表示“是否”，不是“如果”。",
+      "context": "看看那个时段还有没有票。",
+      "explanation": [
+        "意思是“看看那个时段还有没有票”。",
+        "mira 表示“看看”；si 在这里表示“是否”，不是“如果”。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-mila-00-0",
+      "zh": "然后我可以走去米拉之家吗？",
+      "answers": [
+        "¿Y luego puedo ir andando a la Casa Milà?",
+        "Luego puedo ir andando a la Casa Milà",
+        "Y luego puedo ir a pie a la Casa Milà",
+        "Después puedo ir andando a la Casa Milà"
+      ],
+      "hint": "¿{Y} luego puedo ir andando a la Casa {Milà}?",
+      "slots": [
+        "Y",
+        "Milà"
+      ],
+      "display": "¿Y luego puedo ir andando a la Casa Milà?",
+      "wordMeaning": "ir andando 表示步行去；luego 表示之后，目的地前用 a。",
+      "grammar": "ir andando 表示步行去；luego 表示之后，目的地前用 a。",
+      "context": "然后我可以走去米拉之家吗？",
+      "explanation": [
+        "意思是“然后我可以走去米拉之家吗”。",
+        "ir andando 表示步行去；luego 表示之后，目的地前用 a。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-mila-01-0",
+      "zh": "你可以沿着格拉西亚大道走。",
+      "answers": [
+        "Puedes ir por el paseo de Gracia.",
+        "Puedes ir por Passeig de Gràcia",
+        "Puedes caminar por el paseo de Gracia",
+        "Puedes ir andando por el paseo de Gracia"
+      ],
+      "hint": "{Puedes} ir por el paseo de {Gracia}.",
+      "slots": [
+        "Puedes",
+        "Gracia"
+      ],
+      "display": "Puedes ir por el paseo de Gracia.",
+      "wordMeaning": "por 表示沿着或经过；puedes ir 表示“你可以去”。",
+      "grammar": "por 表示沿着或经过；puedes ir 表示“你可以去”。",
+      "context": "你可以沿着格拉西亚大道走。",
+      "explanation": [
+        "意思是“你可以沿着格拉西亚大道走”。",
+        "por 表示沿着或经过；puedes ir 表示“你可以去”。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-mila-02-0",
+      "zh": "走过去大约十分钟。",
+      "answers": [
+        "Son unos diez minutos andando.",
+        "Son unos 10 minutos andando",
+        "Son aproximadamente diez minutos andando",
+        "Son unos diez minutos a pie",
+        "Son diez minutos andando"
+      ],
+      "hint": "{Son} unos diez minutos {andando}.",
+      "slots": [
+        "Son",
+        "andando"
+      ],
+      "display": "Son unos diez minutos andando.",
+      "wordMeaning": "unos 表示约数；diez minutos andando 是“步行十分钟”。",
+      "grammar": "unos 表示约数；diez minutos andando 是“步行十分钟”。",
+      "context": "走过去大约十分钟。",
+      "explanation": [
+        "意思是“走过去大约十分钟”。",
+        "unos 表示约数；diez minutos andando 是“步行十分钟”。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-mila-03-0",
+      "zh": "米拉之家也叫 La Pedrera。",
+      "answers": [
+        "La Casa Milà también se llama La Pedrera.",
+        "La Casa Milà se llama también La Pedrera",
+        "La Casa Milà es también conocida como La Pedrera"
+      ],
+      "hint": "{La} Casa Milà también se llama La {Pedrera}.",
+      "slots": [
+        "La",
+        "Pedrera"
+      ],
+      "display": "La Casa Milà también se llama La Pedrera.",
+      "wordMeaning": "llamarse 表示叫作；también 表示另一个名称也成立。",
+      "grammar": "llamarse 表示叫作；también 表示另一个名称也成立。",
+      "context": "米拉之家也叫 La Pedrera。",
+      "explanation": [
+        "意思是“米拉之家也叫 La Pedrera”。",
+        "llamarse 表示叫作；también 表示另一个名称也成立。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-mila-04-0",
+      "zh": "那里有什么可看的？",
+      "answers": [
+        "¿Qué hay allí?",
+        "Qué hay ahí",
+        "Qué hay allí para ver",
+        "Qué se puede ver allí"
+      ],
+      "hint": "¿{Qué} hay {allí}?",
+      "slots": [
+        "Qué",
+        "allí"
+      ],
+      "display": "¿Qué hay allí?",
+      "wordMeaning": "hay 表示存在；qué hay 问某处有什么，allí 表示那里。",
+      "grammar": "hay 表示存在；qué hay 问某处有什么，allí 表示那里。",
+      "context": "那里有什么可看的？",
+      "explanation": [
+        "意思是“那里有什么可看的”。",
+        "hay 表示存在；qué hay 问某处有什么，allí 表示那里。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-mila-05-0",
+      "zh": "那里有一个屋顶平台，上面有一些造型很特别的烟囱。",
+      "answers": [
+        "Hay una azotea con unas chimeneas muy originales.",
+        "Hay una azotea con chimeneas muy originales",
+        "Hay una terraza en la azotea con unas chimeneas muy originales"
+      ],
+      "hint": "{Hay} una azotea con unas chimeneas muy {originales}.",
+      "slots": [
+        "Hay",
+        "originales"
+      ],
+      "display": "Hay una azotea con unas chimeneas muy originales.",
+      "wordMeaning": "hay 引出某处存在的事物；unas chimeneas 为阴性复数，originales 修饰它。",
+      "grammar": "hay 引出某处存在的事物；unas chimeneas 为阴性复数，originales 修饰它。",
+      "context": "那里有一个屋顶平台，上面有一些造型很特别的烟囱。",
+      "explanation": [
+        "意思是“那里有一个屋顶平台，上面有一些造型很特别的烟囱”。",
+        "hay 引出某处存在的事物；unas chimeneas 为阴性复数，originales 修饰它。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-mila-07-0",
+      "zh": "进去要多少钱？",
+      "answers": [
+        "¿Cuánto cuesta entrar?",
+        "Cuánto cuesta la entrada",
+        "Cuánto cuesta entrar allí",
+        "Cuánto vale entrar"
+      ],
+      "hint": "¿{Cuánto} cuesta {entrar}?",
+      "slots": [
+        "Cuánto",
+        "entrar"
+      ],
+      "display": "¿Cuánto cuesta entrar?",
+      "wordMeaning": "cuánto cuesta + 动词原形，用来问做某事需要多少钱。",
+      "grammar": "cuánto cuesta + 动词原形，用来问做某事需要多少钱。",
+      "context": "进去要多少钱？",
+      "explanation": [
+        "意思是“进去要多少钱”。",
+        "cuánto cuesta + 动词原形，用来问做某事需要多少钱。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-mila-08-0",
+      "zh": "二十九欧元起。",
+      "answers": [
+        "Desde veintinueve euros.",
+        "Desde 29 euros",
+        "A partir de veintinueve euros",
+        "A partir de 29 euros",
+        "Desde veintinueve euros por persona",
+        "Desde 29 euros por persona",
+        "A partir de veintinueve euros por persona",
+        "Las entradas cuestan desde veintinueve euros por persona",
+        "Las entradas cuestan desde 29 euros por persona"
+      ],
+      "hint": "{Desde} veintinueve {euros}.",
+      "slots": [
+        "Desde",
+        "euros"
+      ],
+      "display": "Desde veintinueve euros.",
+      "wordMeaning": "desde + 价格表示起价；veintinueve 也可写作 29。",
+      "grammar": "desde + 价格表示起价；veintinueve 也可写作 29。",
+      "context": "二十九欧元起。",
+      "explanation": [
+        "意思是“二十九欧元起”。",
+        "desde + 价格表示起价；veintinueve 也可写作 29。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-00-0",
+      "zh": "之后你可以吃点东西。",
+      "answers": [
+        "Después puedes comer algo.",
+        "Después puedes comer alguna cosa",
+        "Puedes comer algo después",
+        "Luego puedes comer algo"
+      ],
+      "hint": "{Después} puedes comer {algo}.",
+      "slots": [
+        "Después",
+        "algo"
+      ],
+      "display": "Después puedes comer algo.",
+      "wordMeaning": "después 表示之后；comer algo 是“吃点东西”。",
+      "grammar": "después 表示之后；comer algo 是“吃点东西”。",
+      "context": "之后你可以吃点东西。",
+      "explanation": [
+        "意思是“之后你可以吃点东西”。",
+        "después 表示之后；comer algo 是“吃点东西”。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-01-0",
+      "zh": "然后可以去参观圣家堂。",
+      "answers": [
+        "Luego puedes visitar la Sagrada Familia.",
+        "Después puedes visitar la Sagrada Familia",
+        "Puedes visitar la Sagrada Familia después"
+      ],
+      "hint": "{Luego} puedes visitar la Sagrada {Familia}.",
+      "slots": [
+        "Luego",
+        "Familia"
+      ],
+      "display": "Luego puedes visitar la Sagrada Familia.",
+      "wordMeaning": "luego 表示然后；poder 后接动词原形 visitar。",
+      "grammar": "luego 表示然后；poder 后接动词原形 visitar。",
+      "context": "然后可以去参观圣家堂。",
+      "explanation": [
+        "意思是“然后可以去参观圣家堂”。",
+        "luego 表示然后；poder 后接动词原形 visitar。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-02-0",
+      "zh": "那里也可以走过去吗？",
+      "answers": [
+        "¿También puedo ir andando?",
+        "Puedo ir andando también",
+        "También puedo ir a pie",
+        "Puedo ir a pie también"
+      ],
+      "hint": "¿{También} puedo ir {andando}?",
+      "slots": [
+        "También",
+        "andando"
+      ],
+      "display": "¿También puedo ir andando?",
+      "wordMeaning": "también 表示也；ir andando 与 ir a pie 都表示步行去。",
+      "grammar": "también 表示也；ir andando 与 ir a pie 都表示步行去。",
+      "context": "那里也可以走过去吗？",
+      "explanation": [
+        "意思是“那里也可以走过去吗”。",
+        "también 表示也；ir andando 与 ir a pie 都表示步行去。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-03-0",
+      "zh": "从米拉之家走过去大约需要二十五分钟。",
+      "answers": [
+        "Desde la Casa Milà son unos veinticinco minutos a pie.",
+        "Desde la Casa Milà son unos 25 minutos a pie",
+        "Son unos veinticinco minutos a pie desde la Casa Milà",
+        "Desde la Casa Milà son unos veinticinco minutos andando"
+      ],
+      "hint": "{Desde} la Casa Milà son unos veinticinco minutos a {pie}.",
+      "slots": [
+        "Desde",
+        "pie"
+      ],
+      "display": "Desde la Casa Milà son unos veinticinco minutos a pie.",
+      "wordMeaning": "desde 表示起点；a pie 表示步行，unos 表示约数。",
+      "grammar": "desde 表示起点；a pie 表示步行，unos 表示约数。",
+      "context": "从米拉之家走过去大约需要二十五分钟。",
+      "explanation": [
+        "意思是“从米拉之家走过去大约需要二十五分钟”。",
+        "desde 表示起点；a pie 表示步行，unos 表示约数。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-07-0",
+      "zh": "你推荐我重点看看里面的什么？",
+      "answers": [
+        "¿Qué me recomiendas ver dentro?",
+        "Qué me recomiendas visitar dentro",
+        "Qué me recomiendas ver en el interior"
+      ],
+      "hint": "¿{Qué} me recomiendas ver {dentro}?",
+      "slots": [
+        "Qué",
+        "dentro"
+      ],
+      "display": "¿Qué me recomiendas ver dentro?",
+      "wordMeaning": "dentro 表示里面；recomendar 后可以接动词原形 ver / visitar。",
+      "grammar": "dentro 表示里面；recomendar 后可以接动词原形 ver / visitar。",
+      "context": "你推荐我重点看看里面的什么？",
+      "explanation": [
+        "意思是“你推荐我重点看看里面的什么”。",
+        "dentro 表示里面；recomendar 后可以接动词原形 ver / visitar。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-10-0",
+      "zh": "我想进去看看光线、拍拍照。",
+      "answers": [
+        "Quiero entrar para ver la luz y hacer fotos.",
+        "Quiero entrar para ver la luz y sacar fotos",
+        "Quiero entrar para ver la luz y tomar fotos",
+        "Quiero entrar para hacer fotos y ver la luz"
+      ],
+      "hint": "{Quiero} entrar para ver la luz y hacer {fotos}.",
+      "slots": [
+        "Quiero",
+        "fotos"
+      ],
+      "display": "Quiero entrar para ver la luz y hacer fotos.",
+      "wordMeaning": "para + 动词原形说明目的；hacer fotos 表示拍照。",
+      "grammar": "para + 动词原形说明目的；hacer fotos 表示拍照。",
+      "context": "我想进去看看光线、拍拍照。",
+      "explanation": [
+        "意思是“我想进去看看光线、拍拍照”。",
+        "para + 动词原形说明目的；hacer fotos 表示拍照。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-12-0",
+      "zh": "可以，前提是那个时段还有票。",
+      "answers": [
+        "Sí, si quedan entradas para esa hora.",
+        "Sí si hay entradas para esa hora",
+        "Si quedan entradas para esa hora",
+        "Sí siempre que queden entradas para esa hora"
+      ],
+      "hint": "{Sí}, si quedan entradas para esa {hora}.",
+      "slots": [
+        "Sí",
+        "hora"
+      ],
+      "display": "Sí, si quedan entradas para esa hora.",
+      "wordMeaning": "si 引出条件；quedan entradas 表示还有剩余门票。",
+      "grammar": "si 引出条件；quedan entradas 表示还有剩余门票。",
+      "context": "可以，前提是那个时段还有票。",
+      "explanation": [
+        "意思是“可以，前提是那个时段还有票”。",
+        "si 引出条件；quedan entradas 表示还有剩余门票。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-15-0",
+      "zh": "你还可以参观里面的博物馆。",
+      "answers": [
+        "También puedes visitar el museo.",
+        "Puedes visitar también el museo",
+        "También puedes ver el museo"
+      ],
+      "hint": "{También} puedes visitar el {museo}.",
+      "slots": [
+        "También",
+        "museo"
+      ],
+      "display": "También puedes visitar el museo.",
+      "wordMeaning": "también 表示还／也；puedes visitar 表示“你可以参观”。",
+      "grammar": "también 表示还／也；puedes visitar 表示“你可以参观”。",
+      "context": "你还可以参观里面的博物馆。",
+      "explanation": [
+        "意思是“你还可以参观里面的博物馆”。",
+        "también 表示还／也；puedes visitar 表示“你可以参观”。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-16-0",
+      "zh": "基础门票多少钱？",
+      "answers": [
+        "¿Cuánto cuesta la entrada básica?",
+        "Cuánto vale la entrada básica",
+        "Cuánto cuesta una entrada básica",
+        "Qué precio tiene la entrada básica"
+      ],
+      "hint": "¿{Cuánto} cuesta la entrada {básica}?",
+      "slots": [
+        "Cuánto",
+        "básica"
+      ],
+      "display": "¿Cuánto cuesta la entrada básica?",
+      "wordMeaning": "entrada básica 表示基础门票；cuánto cuesta 问价格。",
+      "grammar": "entrada básica 表示基础门票；cuánto cuesta 问价格。",
+      "context": "基础门票多少钱？",
+      "explanation": [
+        "意思是“基础门票多少钱”。",
+        "entrada básica 表示基础门票；cuánto cuesta 问价格。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-sagrada-18-0",
+      "zh": "想慢慢参观的话，可以安排一个半小时。",
+      "answers": [
+        "Calcula una hora y media para verla con calma.",
+        "Calcula una hora y media para visitarla con calma",
+        "Reserva una hora y media para verla con calma",
+        "Calcula 1 hora y media para verla con calma"
+      ],
+      "hint": "{Calcula} una hora y media para verla con {calma}.",
+      "slots": [
+        "Calcula",
+        "calma"
+      ],
+      "display": "Calcula una hora y media para verla con calma.",
+      "wordMeaning": "calcula 表示预留／安排；verla 的 la 指圣家堂，con calma 表示从容地。",
+      "grammar": "calcula 表示预留／安排；verla 的 la 指圣家堂，con calma 表示从容地。",
+      "context": "想慢慢参观的话，可以安排一个半小时。",
+      "explanation": [
+        "意思是“想慢慢参观的话，可以安排一个半小时”。",
+        "calcula 表示预留／安排；verla 的 la 指圣家堂，con calma 表示从容地。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-hotel-01-0",
+      "zh": "在圣家堂附近的马略卡街上。",
+      "answers": [
+        "Está cerca de la Sagrada Familia, en la calle de Mallorca.",
+        "Está en la calle de Mallorca cerca de la Sagrada Familia",
+        "Está cerca de la Sagrada Familia en la calle Mallorca"
+      ],
+      "hint": "{Está} cerca de la Sagrada Familia, en la calle de {Mallorca}.",
+      "slots": [
+        "Está",
+        "Mallorca"
+      ],
+      "display": "Está cerca de la Sagrada Familia, en la calle de Mallorca.",
+      "wordMeaning": "estar cerca de 表示在……附近；具体街道前用 en。",
+      "grammar": "estar cerca de 表示在……附近；具体街道前用 en。",
+      "context": "在圣家堂附近的马略卡街上。",
+      "explanation": [
+        "意思是“在圣家堂附近的马略卡街上”。",
+        "estar cerca de 表示在……附近；具体街道前用 en。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-hotel-04-0",
+      "zh": "从这里出发，最后正好走到酒店附近。",
+      "answers": [
+        "Empiezas aquí y terminas cerca del hotel.",
+        "Empiezas aquí y acabas cerca del hotel",
+        "Empiezas desde aquí y terminas cerca del hotel"
+      ],
+      "hint": "{Empiezas} aquí y terminas cerca del {hotel}.",
+      "slots": [
+        "Empiezas",
+        "hotel"
+      ],
+      "display": "Empiezas aquí y terminas cerca del hotel.",
+      "wordMeaning": "empiezas 与 terminas 都是对 tú 说；cerca del hotel 表示酒店附近。",
+      "grammar": "empiezas 与 terminas 都是对 tú 说；cerca del hotel 表示酒店附近。",
+      "context": "从这里出发，最后正好走到酒店附近。",
+      "explanation": [
+        "意思是“从这里出发，最后正好走到酒店附近”。",
+        "empiezas 与 terminas 都是对 tú 说；cerca del hotel 表示酒店附近。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-hotel-08-0",
+      "zh": "回头见！",
+      "answers": [
+        "¡Hasta luego!",
+        "Nos vemos luego",
+        "Hasta pronto"
+      ],
+      "hint": "¡{Hasta} {luego}!",
+      "slots": [
+        "Hasta",
+        "luego"
+      ],
+      "display": "¡Hasta luego!",
+      "wordMeaning": "¡Hasta luego! 是常用告别语，可以在不同人的回应中重复练习。",
+      "grammar": "¡Hasta luego! 是常用告别语，可以在不同人的回应中重复练习。",
+      "context": "回头见！",
+      "explanation": [
+        "意思是“回头见”。",
+        "¡Hasta luego! 是常用告别语，可以在不同人的回应中重复练习。"
+      ]
+    },
+    {
+      "id": "gaudi-extra-hotel-09-0",
+      "zh": "回头见，Jasmine！",
+      "answers": [
+        "¡Hasta luego, Jasmine!",
+        "Nos vemos luego Jasmine",
+        "Hasta luego"
+      ],
+      "hint": "¡{Hasta} luego, {Jasmine}!",
+      "slots": [
+        "Hasta",
+        "Jasmine"
+      ],
+      "display": "¡Hasta luego, Jasmine!",
+      "wordMeaning": "向具体的人告别时可以加名字；告别语本身仍是 Hasta luego。",
+      "grammar": "向具体的人告别时可以加名字；告别语本身仍是 Hasta luego。",
+      "context": "回头见，Jasmine！",
+      "explanation": [
+        "意思是“回头见，Jasmine”。",
+        "向具体的人告别时可以加名字；告别语本身仍是 Hasta luego。"
+      ]
     }
   ],
   "nounNote": "名词连同冠词记：la entrada / las entradas，el hotel / los hoteles。景点名称在句中通常说 la Casa Batlló、la Casa Milà、la Sagrada Familia。",
-  "nounNoteTitle": "冠词与景点名称"
+  "nounNoteTitle": "冠词与景点名称",
+  "practiceCoverage": {
+    "policy": "保留有完整表达价值的每次出现；相同表达不按文字去重；跳过单独简单回应、单词释义和数量回答。",
+    "legacyQuestionCount": 33,
+    "units": [
+      {
+        "scene": "plan",
+        "line": 0,
+        "part": 0,
+        "es": "Bueno, me voy.",
+        "questionId": "gaudi-leave"
+      },
+      {
+        "scene": "plan",
+        "line": 1,
+        "part": 0,
+        "es": "¿Qué me recomiendas ver por aquí?",
+        "questionId": "gaudi-recommend"
+      },
+      {
+        "scene": "plan",
+        "line": 2,
+        "part": 0,
+        "es": "¿Qué quieres hacer hoy?",
+        "questionId": "gaudi-want-today"
+      },
+      {
+        "scene": "plan",
+        "line": 3,
+        "part": 0,
+        "es": "Quiero ver algo de Gaudí porque me gusta la arquitectura.",
+        "questionId": "gaudi-because"
+      },
+      {
+        "scene": "plan",
+        "line": 4,
+        "part": 0,
+        "es": "Por aquí tienes la Casa Batlló y la Casa Milà.",
+        "questionId": "gaudi-extra-plan-04-0"
+      },
+      {
+        "scene": "plan",
+        "line": 5,
+        "part": 0,
+        "es": "¿Están cerca?",
+        "questionId": "gaudi-near"
+      },
+      {
+        "scene": "plan",
+        "line": 6,
+        "part": 0,
+        "es": "Las dos están en el paseo de Gracia.",
+        "questionId": "gaudi-both"
+      },
+      {
+        "scene": "plan",
+        "line": 7,
+        "part": 0,
+        "es": "Son obras de Gaudí.",
+        "questionId": "gaudi-works"
+      },
+      {
+        "scene": "plan",
+        "line": 8,
+        "part": 0,
+        "es": "¿Cuál me recomiendas visitar primero?",
+        "questionId": "gaudi-which"
+      },
+      {
+        "scene": "plan",
+        "line": 9,
+        "part": 0,
+        "es": "Está a unos cinco minutos de aquí.",
+        "questionId": "gaudi-five-minutes"
+      },
+      {
+        "scene": "batllo",
+        "line": 0,
+        "part": 0,
+        "es": "¿Cuánto cuesta la entrada?",
+        "questionId": "gaudi-ticket"
+      },
+      {
+        "scene": "batllo",
+        "line": 1,
+        "part": 0,
+        "es": "¿Cuánto dura la visita?",
+        "questionId": "gaudi-duration"
+      },
+      {
+        "scene": "batllo",
+        "line": 2,
+        "part": 0,
+        "es": "Desde veintinueve euros por persona.",
+        "questionId": "gaudi-price-29"
+      },
+      {
+        "scene": "batllo",
+        "line": 3,
+        "part": 0,
+        "es": "La visita dura una hora y cuarto, más o menos.",
+        "questionId": "gaudi-quarter"
+      },
+      {
+        "scene": "batllo",
+        "line": 4,
+        "part": 0,
+        "es": "¿Puedo entrar a las diez?",
+        "questionId": "gaudi-ten"
+      },
+      {
+        "scene": "batllo",
+        "line": 5,
+        "part": 0,
+        "es": "Mira si hay entradas para esa hora.",
+        "questionId": "gaudi-extra-batllo-05-0"
+      },
+      {
+        "scene": "batllo",
+        "line": 6,
+        "part": 0,
+        "es": "Es mejor reservar por internet.",
+        "questionId": "gaudi-online"
+      },
+      {
+        "scene": "mila",
+        "line": 0,
+        "part": 0,
+        "es": "¿Y luego puedo ir andando a la Casa Milà?",
+        "questionId": "gaudi-extra-mila-00-0"
+      },
+      {
+        "scene": "mila",
+        "line": 1,
+        "part": 0,
+        "es": "Puedes ir por el paseo de Gracia.",
+        "questionId": "gaudi-extra-mila-01-0"
+      },
+      {
+        "scene": "mila",
+        "line": 2,
+        "part": 0,
+        "es": "Son unos diez minutos andando.",
+        "questionId": "gaudi-extra-mila-02-0"
+      },
+      {
+        "scene": "mila",
+        "line": 3,
+        "part": 0,
+        "es": "La Casa Milà también se llama La Pedrera.",
+        "questionId": "gaudi-extra-mila-03-0"
+      },
+      {
+        "scene": "mila",
+        "line": 4,
+        "part": 0,
+        "es": "¿Qué hay allí?",
+        "questionId": "gaudi-extra-mila-04-0"
+      },
+      {
+        "scene": "mila",
+        "line": 5,
+        "part": 0,
+        "es": "Hay una azotea con unas chimeneas muy originales.",
+        "questionId": "gaudi-extra-mila-05-0"
+      },
+      {
+        "scene": "mila",
+        "line": 6,
+        "part": 0,
+        "es": "Quiero subir para hacer fotos.",
+        "questionId": "gaudi-photo"
+      },
+      {
+        "scene": "mila",
+        "line": 7,
+        "part": 0,
+        "es": "¿Cuánto cuesta entrar?",
+        "questionId": "gaudi-extra-mila-07-0"
+      },
+      {
+        "scene": "mila",
+        "line": 8,
+        "part": 0,
+        "es": "Desde veintinueve euros.",
+        "questionId": "gaudi-extra-mila-08-0"
+      },
+      {
+        "scene": "mila",
+        "line": 9,
+        "part": 0,
+        "es": "Calcula una hora y media para la visita.",
+        "questionId": "gaudi-half"
+      },
+      {
+        "scene": "mila",
+        "line": 10,
+        "part": 0,
+        "es": "Quiero reservar para las doce.",
+        "questionId": "gaudi-twelve"
+      },
+      {
+        "scene": "mila",
+        "line": 11,
+        "part": 0,
+        "es": "No quiero ir con prisas.",
+        "questionId": "gaudi-no-rush"
+      },
+      {
+        "scene": "sagrada",
+        "line": 0,
+        "part": 0,
+        "es": "Después puedes comer algo.",
+        "questionId": "gaudi-extra-sagrada-00-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 1,
+        "part": 0,
+        "es": "Luego puedes visitar la Sagrada Familia.",
+        "questionId": "gaudi-extra-sagrada-01-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 2,
+        "part": 0,
+        "es": "¿También puedo ir andando?",
+        "questionId": "gaudi-extra-sagrada-02-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 3,
+        "part": 0,
+        "es": "Desde la Casa Milà son unos veinticinco minutos a pie.",
+        "questionId": "gaudi-extra-sagrada-03-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 5,
+        "part": 0,
+        "es": "Tengo muchas ganas de verla.",
+        "questionId": "gaudi-eager"
+      },
+      {
+        "scene": "sagrada",
+        "line": 6,
+        "part": 0,
+        "es": "Es famosa por su arquitectura y por la luz del interior.",
+        "questionId": "gaudi-famous"
+      },
+      {
+        "scene": "sagrada",
+        "line": 7,
+        "part": 0,
+        "es": "¿Qué me recomiendas ver dentro?",
+        "questionId": "gaudi-extra-sagrada-07-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 8,
+        "part": 0,
+        "es": "Hay unas vidrieras preciosas.",
+        "questionId": "gaudi-windows"
+      },
+      {
+        "scene": "sagrada",
+        "line": 9,
+        "part": 0,
+        "es": "Las columnas son impresionantes.",
+        "questionId": "gaudi-columns"
+      },
+      {
+        "scene": "sagrada",
+        "line": 10,
+        "part": 0,
+        "es": "Quiero entrar para ver la luz y hacer fotos.",
+        "questionId": "gaudi-extra-sagrada-10-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 11,
+        "part": 0,
+        "es": "¿Puedo ir a las tres de la tarde?",
+        "questionId": "gaudi-three"
+      },
+      {
+        "scene": "sagrada",
+        "line": 12,
+        "part": 0,
+        "es": "Sí, si quedan entradas para esa hora.",
+        "questionId": "gaudi-extra-sagrada-12-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 13,
+        "part": 0,
+        "es": "Tienes que entrar a la hora reservada.",
+        "questionId": "gaudi-timed"
+      },
+      {
+        "scene": "sagrada",
+        "line": 14,
+        "part": 0,
+        "es": "¿La entrada incluye una audioguía?",
+        "questionId": "gaudi-audioguide"
+      },
+      {
+        "scene": "sagrada",
+        "line": 15,
+        "part": 0,
+        "es": "También puedes visitar el museo.",
+        "questionId": "gaudi-extra-sagrada-15-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 16,
+        "part": 0,
+        "es": "¿Cuánto cuesta la entrada básica?",
+        "questionId": "gaudi-extra-sagrada-16-0"
+      },
+      {
+        "scene": "sagrada",
+        "line": 17,
+        "part": 0,
+        "es": "Cuesta veintiséis euros.",
+        "questionId": "gaudi-price-26"
+      },
+      {
+        "scene": "sagrada",
+        "line": 18,
+        "part": 0,
+        "es": "Calcula una hora y media para verla con calma.",
+        "questionId": "gaudi-extra-sagrada-18-0"
+      },
+      {
+        "scene": "hotel",
+        "line": 0,
+        "part": 0,
+        "es": "Por cierto, ¿dónde está tu hotel?",
+        "questionId": "gaudi-hotel"
+      },
+      {
+        "scene": "hotel",
+        "line": 1,
+        "part": 0,
+        "es": "Está cerca de la Sagrada Familia, en la calle de Mallorca.",
+        "questionId": "gaudi-extra-hotel-01-0"
+      },
+      {
+        "scene": "hotel",
+        "line": 2,
+        "part": 0,
+        "es": "Quiero volver andando después de la visita.",
+        "questionId": "gaudi-walk-back"
+      },
+      {
+        "scene": "hotel",
+        "line": 3,
+        "part": 0,
+        "es": "Esta ruta te viene perfecta.",
+        "questionId": "gaudi-route"
+      },
+      {
+        "scene": "hotel",
+        "line": 4,
+        "part": 0,
+        "es": "Empiezas aquí y terminas cerca del hotel.",
+        "questionId": "gaudi-extra-hotel-04-0"
+      },
+      {
+        "scene": "hotel",
+        "line": 6,
+        "part": 0,
+        "es": "Así puedo volver al hotel para descansar.",
+        "questionId": "gaudi-rest"
+      },
+      {
+        "scene": "hotel",
+        "line": 8,
+        "part": 0,
+        "es": "¡Hasta luego!",
+        "questionId": "gaudi-extra-hotel-08-0"
+      },
+      {
+        "scene": "hotel",
+        "line": 9,
+        "part": 0,
+        "es": "¡Hasta luego, Jasmine!",
+        "questionId": "gaudi-extra-hotel-09-0"
+      },
+      {
+        "scene": "hotel",
+        "line": 10,
+        "part": 0,
+        "es": "¡Que lo pases bien!",
+        "questionId": "gaudi-enjoy"
+      }
+    ],
+    "excluded": [
+      {
+        "scene": "sagrada",
+        "line": 4,
+        "es": "¡Qué bien!",
+        "reason": "单独的简单回应或致谢"
+      },
+      {
+        "scene": "hotel",
+        "line": 5,
+        "es": "¡Genial!",
+        "reason": "单独的简单回应或致谢"
+      },
+      {
+        "scene": "hotel",
+        "line": 7,
+        "es": "Perfecto. Muchas gracias, Wendy.",
+        "reason": "单独的简单回应或致谢"
+      }
+    ],
+    "supplementalQuestionIds": [
+      "gaudi-roof"
+    ]
+  }
 });

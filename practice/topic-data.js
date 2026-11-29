@@ -401,5 +401,1161 @@
     q.explanation=explanations[q.id];
     q.answers.push(...(extraAnswers[q.id]||[]));
   });
-  return {id:'barcelona-cafe',title:'在巴塞罗那，聊起第一句西语',scenes,grammar,verbs,nouns,phrases,questions};
+  // Expanded practice bank: repeated source occurrences keep independent IDs.
+  questions.push(...[
+  {
+    "id": "cafe-extra-order-01-0",
+    "zh": "早上好！",
+    "answers": [
+      "¡Buenos días!"
+    ],
+    "hint": "¡{Buenos} {días}!",
+    "slots": [
+      "Buenos",
+      "días"
+    ],
+    "display": "¡Buenos días!",
+    "wordMeaning": "问候语常用复数 buenos días。",
+    "grammar": "问候语常用复数 buenos días。",
+    "context": "早上好！",
+    "explanation": [
+      "意思是“早上好”。",
+      "问候语常用复数 buenos días。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-02-0",
+    "zh": "欢迎光临！",
+    "answers": [
+      "¡Bienvenida!",
+      "Bienvenida a la cafetería"
+    ],
+    "hint": "¡{Bienvenida}!",
+    "slots": [
+      "Bienvenida"
+    ],
+    "display": "¡Bienvenida!",
+    "wordMeaning": "bienvenida 表示欢迎女性；欢迎男性用 bienvenido。",
+    "grammar": "bienvenida 表示欢迎女性；欢迎男性用 bienvenido。",
+    "context": "欢迎光临！",
+    "explanation": [
+      "意思是“欢迎光临”。",
+      "bienvenida 表示欢迎女性；欢迎男性用 bienvenido。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-03-0",
+    "zh": "你好吗？",
+    "answers": [
+      "¿Qué tal?",
+      "Cómo estás",
+      "Qué tal estás"
+    ],
+    "hint": "¿{Qué} {tal}?",
+    "slots": [
+      "Qué",
+      "tal"
+    ],
+    "display": "¿Qué tal?",
+    "wordMeaning": "¿Qué tal? 是常用的“你好吗”；也可以说 ¿Cómo estás?。",
+    "grammar": "¿Qué tal? 是常用的“你好吗”；也可以说 ¿Cómo estás?。",
+    "context": "你好吗？",
+    "explanation": [
+      "意思是“你好吗”。",
+      "¿Qué tal? 是常用的“你好吗”；也可以说 ¿Cómo estás?。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-05-0",
+    "zh": "请给我一杯咖啡，好吗？",
+    "answers": [
+      "¿Me pones un café, por favor?",
+      "Me puedes poner un café por favor",
+      "Un café por favor",
+      "Quiero un café por favor"
+    ],
+    "hint": "¿{Me} pones un café, por {favor}?",
+    "slots": [
+      "Me",
+      "favor"
+    ],
+    "display": "¿Me pones un café, por favor?",
+    "wordMeaning": "¿Me pones…? 是西班牙常见点单说法；por favor 表示“请”。",
+    "grammar": "¿Me pones…? 是西班牙常见点单说法；por favor 表示“请”。",
+    "context": "请给我一杯咖啡，好吗？",
+    "explanation": [
+      "意思是“请给我一杯咖啡，好吗”。",
+      "¿Me pones…? 是西班牙常见点单说法；por favor 表示“请”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-06-0",
+    "zh": "我们有美式、卡布奇诺和加奶咖啡。",
+    "answers": [
+      "Tenemos café americano, capuchino y café con leche."
+    ],
+    "hint": "{Tenemos} café americano, capuchino y café con {leche}.",
+    "slots": [
+      "Tenemos",
+      "leche"
+    ],
+    "display": "Tenemos café americano, capuchino y café con leche.",
+    "wordMeaning": "tenemos 表示“我们有”；列举最后一项前用 y 连接。",
+    "grammar": "tenemos 表示“我们有”；列举最后一项前用 y 连接。",
+    "context": "我们有美式、卡布奇诺和加奶咖啡。",
+    "explanation": [
+      "意思是“我们有美式、卡布奇诺和加奶咖啡”。",
+      "tenemos 表示“我们有”；列举最后一项前用 y 连接。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-07-0",
+    "zh": "你想喝哪一种？",
+    "answers": [
+      "¿Qué te apetece?",
+      "Qué quieres tomar",
+      "Qué te gustaría tomar",
+      "Qué quieres beber"
+    ],
+    "hint": "¿{Qué} te {apetece}?",
+    "slots": [
+      "Qué",
+      "apetece"
+    ],
+    "display": "¿Qué te apetece?",
+    "wordMeaning": "apetecer 表示“想要／想吃喝”；te apetece 是“你想来……”的问法。",
+    "grammar": "apetecer 表示“想要／想吃喝”；te apetece 是“你想来……”的问法。",
+    "context": "你想喝哪一种？",
+    "explanation": [
+      "意思是“你想喝哪一种”。",
+      "apetecer 表示“想要／想吃喝”；te apetece 是“你想来……”的问法。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-09-0",
+    "zh": "我们还有刚做好的肉桂卷。",
+    "answers": [
+      "También tenemos rollos de canela recién hechos.",
+      "También tenemos rollos de canela que están recién hechos",
+      "Tenemos también rollos de canela recién hechos"
+    ],
+    "hint": "{También} tenemos rollos de canela recién {hechos}.",
+    "slots": [
+      "También",
+      "hechos"
+    ],
+    "display": "También tenemos rollos de canela recién hechos.",
+    "wordMeaning": "también 表示“还／也”；recién hechos 随复数 rollos 用阳性复数。",
+    "grammar": "también 表示“还／也”；recién hechos 随复数 rollos 用阳性复数。",
+    "context": "我们还有刚做好的肉桂卷。",
+    "explanation": [
+      "意思是“我们还有刚做好的肉桂卷”。",
+      "también 表示“还／也”；recién hechos 随复数 rollos 用阳性复数。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-10-0",
+    "zh": "你想来一个吗？",
+    "answers": [
+      "¿Quieres uno?",
+      "Quieres un rollo",
+      "Quieres un rollo de canela",
+      "Te apetece uno"
+    ],
+    "hint": "¿{Quieres} {uno}?",
+    "slots": [
+      "Quieres",
+      "uno"
+    ],
+    "display": "¿Quieres uno?",
+    "wordMeaning": "uno 代指前面提到的一个肉桂卷；不必再重复名词。",
+    "grammar": "uno 代指前面提到的一个肉桂卷；不必再重复名词。",
+    "context": "你想来一个吗？",
+    "explanation": [
+      "意思是“你想来一个吗”。",
+      "uno 代指前面提到的一个肉桂卷；不必再重复名词。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-12-0",
+    "zh": "肉桂卷卖四欧元。",
+    "answers": [
+      "El rollo cuesta cuatro euros.",
+      "El rollo cuesta 4 euros",
+      "El rollo vale cuatro euros",
+      "El rollo de canela cuesta cuatro euros",
+      "Cuesta cuatro euros"
+    ],
+    "hint": "{El} rollo cuesta cuatro {euros}.",
+    "slots": [
+      "El",
+      "euros"
+    ],
+    "display": "El rollo cuesta cuatro euros.",
+    "wordMeaning": "问一个肉桂卷的价格，用单数 cuesta；四欧元也可以写作 4 euros。",
+    "grammar": "问一个肉桂卷的价格，用单数 cuesta；四欧元也可以写作 4 euros。",
+    "context": "肉桂卷卖四欧元。",
+    "explanation": [
+      "意思是“肉桂卷卖四欧元”。",
+      "问一个肉桂卷的价格，用单数 cuesta；四欧元也可以写作 4 euros。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-13-0",
+    "zh": "而加奶咖啡三欧五十。",
+    "answers": [
+      "Y el café con leche, tres euros con cincuenta.",
+      "El café con leche cuesta tres euros con cincuenta",
+      "Y el café con leche cuesta tres euros con cincuenta",
+      "El café con leche cuesta 3 euros con 50",
+      "El café con leche cuesta 3,50 euros",
+      "Y el café con leche 3,50 euros"
+    ],
+    "hint": "{Y} el café con leche, tres euros con {cincuenta}.",
+    "slots": [
+      "Y",
+      "cincuenta"
+    ],
+    "display": "Y el café con leche, tres euros con cincuenta.",
+    "wordMeaning": "省略已知的 cuesta；tres euros con cincuenta 表示三欧五十。",
+    "grammar": "省略已知的 cuesta；tres euros con cincuenta 表示三欧五十。",
+    "context": "而加奶咖啡三欧五十。",
+    "explanation": [
+      "意思是“而加奶咖啡三欧五十”。",
+      "省略已知的 cuesta；tres euros con cincuenta 表示三欧五十。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-14-0",
+    "zh": "好的，那也来一个肉桂卷。",
+    "answers": [
+      "Vale, pues un rollo también.",
+      "Vale un rollo también",
+      "Un rollo también por favor",
+      "Entonces un rollo también",
+      "Pues un rollo también"
+    ],
+    "hint": "{Vale}, pues un rollo {también}.",
+    "slots": [
+      "Vale",
+      "también"
+    ],
+    "display": "Vale, pues un rollo también.",
+    "wordMeaning": "también 表示“也”；un rollo 省略了已知的 de canela。",
+    "grammar": "también 表示“也”；un rollo 省略了已知的 de canela。",
+    "context": "好的，那也来一个肉桂卷。",
+    "explanation": [
+      "意思是“好的，那也来一个肉桂卷”。",
+      "también 表示“也”；un rollo 省略了已知的 de canela。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-15-0",
+    "zh": "一共是七欧五十。",
+    "answers": [
+      "Son siete euros con cincuenta en total.",
+      "Son 7 euros con 50 en total",
+      "Son 7,50 euros en total",
+      "En total son siete euros con cincuenta",
+      "Son siete con cincuenta en total"
+    ],
+    "hint": "{Son} siete euros con cincuenta en {total}.",
+    "slots": [
+      "Son",
+      "total"
+    ],
+    "display": "Son siete euros con cincuenta en total.",
+    "wordMeaning": "en total 表示“一共”；七欧五十也可写作 7,50 euros。",
+    "grammar": "en total 表示“一共”；七欧五十也可写作 7,50 euros。",
+    "context": "一共是七欧五十。",
+    "explanation": [
+      "意思是“一共是七欧五十”。",
+      "en total 表示“一共”；七欧五十也可写作 7,50 euros。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-16-0",
+    "zh": "在这里吃喝，还是带走？",
+    "answers": [
+      "¿Para tomar aquí o para llevar?",
+      "Para aquí o para llevar",
+      "Para tomar aquí o llevar",
+      "Para comer aquí o para llevar"
+    ],
+    "hint": "¿{Para} tomar aquí o para {llevar}?",
+    "slots": [
+      "Para",
+      "llevar"
+    ],
+    "display": "¿Para tomar aquí o para llevar?",
+    "wordMeaning": "para tomar aquí 表示堂食；para llevar 表示外带，o 表示“还是”。",
+    "grammar": "para tomar aquí 表示堂食；para llevar 表示外带，o 表示“还是”。",
+    "context": "在这里吃喝，还是带走？",
+    "explanation": [
+      "意思是“在这里吃喝，还是带走”。",
+      "para tomar aquí 表示堂食；para llevar 表示外带，o 表示“还是”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-19-0",
+    "zh": "我想坐在窗边。",
+    "answers": [
+      "Quiero sentarme junto a la ventana.",
+      "Me quiero sentar junto a la ventana",
+      "Quiero sentarme al lado de la ventana",
+      "Me quiero sentar al lado de la ventana"
+    ],
+    "hint": "{Quiero} sentarme junto a la {ventana}.",
+    "slots": [
+      "Quiero",
+      "ventana"
+    ],
+    "display": "Quiero sentarme junto a la ventana.",
+    "wordMeaning": "sentarme = sentar + me；junto a la ventana 表示“在窗边”。",
+    "grammar": "sentarme = sentar + me；junto a la ventana 表示“在窗边”。",
+    "context": "我想坐在窗边。",
+    "explanation": [
+      "意思是“我想坐在窗边”。",
+      "sentarme = sentar + me；junto a la ventana 表示“在窗边”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-20-0",
+    "zh": "那里晒得到太阳。",
+    "answers": [
+      "Allí da el sol.",
+      "Da el sol allí",
+      "Ahí da el sol",
+      "Allí hay sol"
+    ],
+    "hint": "{Allí} da el {sol}.",
+    "slots": [
+      "Allí",
+      "sol"
+    ],
+    "display": "Allí da el sol.",
+    "wordMeaning": "dar el sol 表示阳光照到；allí 表示“那里”。",
+    "grammar": "dar el sol 表示阳光照到；allí 表示“那里”。",
+    "context": "那里晒得到太阳。",
+    "explanation": [
+      "意思是“那里晒得到太阳”。",
+      "dar el sol 表示阳光照到；allí 表示“那里”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-22-0",
+    "zh": "你可以付现金或刷卡。",
+    "answers": [
+      "Puedes pagar en efectivo o con tarjeta.",
+      "Puedes pagar con tarjeta o en efectivo",
+      "Se puede pagar en efectivo o con tarjeta",
+      "Puede pagar en efectivo o con tarjeta"
+    ],
+    "hint": "{Puedes} pagar en efectivo o con {tarjeta}.",
+    "slots": [
+      "Puedes",
+      "tarjeta"
+    ],
+    "display": "Puedes pagar en efectivo o con tarjeta.",
+    "wordMeaning": "poder + 动词原形表示“可以”；en efectivo 是现金，con tarjeta 是刷卡。",
+    "grammar": "poder + 动词原形表示“可以”；en efectivo 是现金，con tarjeta 是刷卡。",
+    "context": "你可以付现金或刷卡。",
+    "explanation": [
+      "意思是“你可以付现金或刷卡”。",
+      "poder + 动词原形表示“可以”；en efectivo 是现金，con tarjeta 是刷卡。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-27-0",
+    "zh": "坐下吧，想坐哪里都可以。",
+    "answers": [
+      "Siéntate donde quieras.",
+      "Siéntate donde tú quieras",
+      "Puedes sentarte donde quieras"
+    ],
+    "hint": "{Siéntate} donde {quieras}.",
+    "slots": [
+      "Siéntate",
+      "quieras"
+    ],
+    "display": "Siéntate donde quieras.",
+    "wordMeaning": "siéntate 是对 tú 说的“坐下吧”；donde quieras 表示“你想坐哪里都可以”。",
+    "grammar": "siéntate 是对 tú 说的“坐下吧”；donde quieras 表示“你想坐哪里都可以”。",
+    "context": "坐下吧，想坐哪里都可以。",
+    "explanation": [
+      "意思是“坐下吧，想坐哪里都可以”。",
+      "siéntate 是对 tú 说的“坐下吧”；donde quieras 表示“你想坐哪里都可以”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-order-28-0",
+    "zh": "我这就给你送过去。",
+    "answers": [
+      "Ahora te lo llevo.",
+      "Te lo llevo ahora",
+      "Ahora mismo te lo llevo",
+      "Ahora te llevo el pedido"
+    ],
+    "hint": "{Ahora} te lo {llevo}.",
+    "slots": [
+      "Ahora",
+      "llevo"
+    ],
+    "display": "Ahora te lo llevo.",
+    "wordMeaning": "te lo llevo 表示“给你送过去”；lo 指前面点的东西，ahora 表示“这就”。",
+    "grammar": "te lo llevo 表示“给你送过去”；lo 指前面点的东西，ahora 表示“这就”。",
+    "context": "我这就给你送过去。",
+    "explanation": [
+      "意思是“我这就给你送过去”。",
+      "te lo llevo 表示“给你送过去”；lo 指前面点的东西，ahora 表示“这就”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-coffee-00-0",
+    "zh": "这是你的咖啡和你的肉桂卷。",
+    "answers": [
+      "Aquí tienes tu café y tu rollo de canela.",
+      "Aquí tienes el café y el rollo de canela",
+      "Aquí están tu café y tu rollo de canela"
+    ],
+    "hint": "{Aquí} tienes tu café y tu rollo de {canela}.",
+    "slots": [
+      "Aquí",
+      "canela"
+    ],
+    "display": "Aquí tienes tu café y tu rollo de canela.",
+    "wordMeaning": "Aquí tienes… 是递东西时的常用说法；tu 表示“你的”。",
+    "grammar": "Aquí tienes… 是递东西时的常用说法；tu 表示“你的”。",
+    "context": "这是你的咖啡和你的肉桂卷。",
+    "explanation": [
+      "意思是“这是你的咖啡和你的肉桂卷”。",
+      "Aquí tienes… 是递东西时的常用说法；tu 表示“你的”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-coffee-01-0",
+    "zh": "慢慢享用！",
+    "answers": [
+      "¡Que aproveche!",
+      "Buen provecho",
+      "Que aproveches"
+    ],
+    "hint": "¡{Que} {aproveche}!",
+    "slots": [
+      "Que",
+      "aproveche"
+    ],
+    "display": "¡Que aproveche!",
+    "wordMeaning": "¡Que aproveche! 是用餐时的祝愿，相当于“慢慢享用”。",
+    "grammar": "¡Que aproveche! 是用餐时的祝愿，相当于“慢慢享用”。",
+    "context": "慢慢享用！",
+    "explanation": [
+      "意思是“慢慢享用”。",
+      "¡Que aproveche! 是用餐时的祝愿，相当于“慢慢享用”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-coffee-02-0",
+    "zh": "咖啡闻起来真香！",
+    "answers": [
+      "¡Qué bien huele el café!",
+      "Qué bien huele este café",
+      "El café huele muy bien",
+      "Qué bien que huele el café"
+    ],
+    "hint": "¡{Qué} bien huele el {café}!",
+    "slots": [
+      "Qué",
+      "café"
+    ],
+    "display": "¡Qué bien huele el café!",
+    "wordMeaning": "oler 的现在时第三人称用 huele；¡Qué bien huele! 表示“闻起来真香”。",
+    "grammar": "oler 的现在时第三人称用 huele；¡Qué bien huele! 表示“闻起来真香”。",
+    "context": "咖啡闻起来真香！",
+    "explanation": [
+      "意思是“咖啡闻起来真香”。",
+      "oler 的现在时第三人称用 huele；¡Qué bien huele! 表示“闻起来真香”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-coffee-03-0",
+    "zh": "肉桂卷太好吃了！",
+    "answers": [
+      "¡El rollo está buenísimo!",
+      "El rollo de canela está buenísimo",
+      "El rollo está muy bueno",
+      "Está buenísimo el rollo"
+    ],
+    "hint": "¡{El} rollo está {buenísimo}!",
+    "slots": [
+      "El",
+      "buenísimo"
+    ],
+    "display": "¡El rollo está buenísimo!",
+    "wordMeaning": "estar + 形容词描述吃起来怎么样；buenísimo 表示“特别好吃”。",
+    "grammar": "estar + 形容词描述吃起来怎么样；buenísimo 表示“特别好吃”。",
+    "context": "肉桂卷太好吃了！",
+    "explanation": [
+      "意思是“肉桂卷太好吃了”。",
+      "estar + 形容词描述吃起来怎么样；buenísimo 表示“特别好吃”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-coffee-05-0",
+    "zh": "这是我今天早上亲手做的。",
+    "answers": [
+      "Lo he hecho yo esta mañana.",
+      "Lo he hecho esta mañana",
+      "Esta mañana lo he hecho yo",
+      "Lo hice yo esta mañana"
+    ],
+    "hint": "{Lo} he hecho yo esta {mañana}.",
+    "slots": [
+      "Lo",
+      "mañana"
+    ],
+    "display": "Lo he hecho yo esta mañana.",
+    "wordMeaning": "he hecho 是 hacer 的现在完成时；yo 在这里强调是我亲手做的。",
+    "grammar": "he hecho 是 hacer 的现在完成时；yo 在这里强调是我亲手做的。",
+    "context": "这是我今天早上亲手做的。",
+    "explanation": [
+      "意思是“这是我今天早上亲手做的”。",
+      "he hecho 是 hacer 的现在完成时；yo 在这里强调是我亲手做的。"
+    ]
+  },
+  {
+    "id": "cafe-extra-coffee-06-0",
+    "zh": "这是本店的秘密配方！",
+    "answers": [
+      "¡Es la receta secreta de la casa!",
+      "Es la receta secreta del local",
+      "Es nuestra receta secreta",
+      "Esta es la receta secreta de la casa"
+    ],
+    "hint": "¡{Es} la receta secreta de la {casa}!",
+    "slots": [
+      "Es",
+      "casa"
+    ],
+    "display": "¡Es la receta secreta de la casa!",
+    "wordMeaning": "de la casa 在餐饮场景指“本店的”；receta secreta 是秘密配方。",
+    "grammar": "de la casa 在餐饮场景指“本店的”；receta secreta 是秘密配方。",
+    "context": "这是本店的秘密配方！",
+    "explanation": [
+      "意思是“这是本店的秘密配方”。",
+      "de la casa 在餐饮场景指“本店的”；receta secreta 是秘密配方。"
+    ]
+  },
+  {
+    "id": "cafe-extra-meet-01-0",
+    "zh": "那你呢？",
+    "answers": [
+      "¿Y tú?",
+      "Y tú qué tal",
+      "Y usted"
+    ],
+    "hint": "¿{Y} {tú}?",
+    "slots": [
+      "Y",
+      "tú"
+    ],
+    "display": "¿Y tú?",
+    "wordMeaning": "¿Y tú? 用来把刚才的问题问回对方；tú 是人称代词，要带重音。",
+    "grammar": "¿Y tú? 用来把刚才的问题问回对方；tú 是人称代词，要带重音。",
+    "context": "那你呢？",
+    "explanation": [
+      "意思是“那你呢”。",
+      "¿Y tú? 用来把刚才的问题问回对方；tú 是人称代词，要带重音。"
+    ]
+  },
+  {
+    "id": "cafe-extra-meet-03-0",
+    "zh": "我是 Wendy。",
+    "answers": [
+      "Soy Wendy.",
+      "Me llamo Wendy",
+      "Mi nombre es Wendy"
+    ],
+    "hint": "{Soy} {Wendy}.",
+    "slots": [
+      "Soy",
+      "Wendy"
+    ],
+    "display": "Soy Wendy.",
+    "wordMeaning": "soy 是 ser 的第一人称；介绍自己也可以说 Me llamo Wendy。",
+    "grammar": "soy 是 ser 的第一人称；介绍自己也可以说 Me llamo Wendy。",
+    "context": "我是 Wendy。",
+    "explanation": [
+      "意思是“我是 Wendy”。",
+      "soy 是 ser 的第一人称；介绍自己也可以说 Me llamo Wendy。"
+    ]
+  },
+  {
+    "id": "cafe-extra-meet-07-0",
+    "zh": "我是西班牙人，来自巴塞罗那。",
+    "answers": [
+      "Yo soy española, de Barcelona.",
+      "Soy española de Barcelona",
+      "Soy española y soy de Barcelona",
+      "Yo soy española y de Barcelona"
+    ],
+    "hint": "{Yo} soy española, de {Barcelona}.",
+    "slots": [
+      "Yo",
+      "Barcelona"
+    ],
+    "display": "Yo soy española, de Barcelona.",
+    "wordMeaning": "española 是女性的国籍形容词；de Barcelona 表示来自巴塞罗那。",
+    "grammar": "española 是女性的国籍形容词；de Barcelona 表示来自巴塞罗那。",
+    "context": "我是西班牙人，来自巴塞罗那。",
+    "explanation": [
+      "意思是“我是西班牙人，来自巴塞罗那”。",
+      "española 是女性的国籍形容词；de Barcelona 表示来自巴塞罗那。"
+    ]
+  },
+  {
+    "id": "cafe-extra-meet-17-0",
+    "zh": "谢谢你教我！",
+    "answers": [
+      "¡Gracias por enseñarme!",
+      "Gracias por enseñarme español",
+      "Muchas gracias por enseñarme"
+    ],
+    "hint": "¡{Gracias} por {enseñarme}!",
+    "slots": [
+      "Gracias",
+      "enseñarme"
+    ],
+    "display": "¡Gracias por enseñarme!",
+    "wordMeaning": "gracias por + 动词原形表示感谢某事；enseñarme 是“教我”。",
+    "grammar": "gracias por + 动词原形表示感谢某事；enseñarme 是“教我”。",
+    "context": "谢谢你教我！",
+    "explanation": [
+      "意思是“谢谢你教我”。",
+      "gracias por + 动词原形表示感谢某事；enseñarme 是“教我”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-meet-20-0",
+    "zh": "才三个月？",
+    "answers": [
+      "¿Solo tres meses?",
+      "Solo 3 meses",
+      "Solamente tres meses",
+      "Tan solo tres meses"
+    ],
+    "hint": "¿{Solo} tres {meses}?",
+    "slots": [
+      "Solo",
+      "meses"
+    ],
+    "display": "¿Solo tres meses?",
+    "wordMeaning": "solo 表示“仅仅／才”；问句里省略了重复的学西语背景。",
+    "grammar": "solo 表示“仅仅／才”；问句里省略了重复的学西语背景。",
+    "context": "才三个月？",
+    "explanation": [
+      "意思是“才三个月”。",
+      "solo 表示“仅仅／才”；问句里省略了重复的学西语背景。"
+    ]
+  },
+  {
+    "id": "cafe-extra-meet-21-0",
+    "zh": "你西班牙语已经说得很好了！",
+    "answers": [
+      "¡Hablas muy bien español!",
+      "Hablas español muy bien",
+      "Hablas español muy bien ya",
+      "Ya hablas muy bien español"
+    ],
+    "hint": "¡{Hablas} muy bien {español}!",
+    "slots": [
+      "Hablas",
+      "español"
+    ],
+    "display": "¡Hablas muy bien español!",
+    "wordMeaning": "hablar + 语言表示说某种语言；muy bien 表示“很好”。",
+    "grammar": "hablar + 语言表示说某种语言；muy bien 表示“很好”。",
+    "context": "你西班牙语已经说得很好了！",
+    "explanation": [
+      "意思是“你西班牙语已经说得很好了”。",
+      "hablar + 语言表示说某种语言；muy bien 表示“很好”。"
+    ]
+  },
+  {
+    "id": "cafe-extra-meet-22-0",
+    "zh": "你很有天赋！",
+    "answers": [
+      "¡Tienes mucho talento!",
+      "Tienes mucho talento para los idiomas",
+      "Tú tienes mucho talento"
+    ],
+    "hint": "¡{Tienes} mucho {talento}!",
+    "slots": [
+      "Tienes",
+      "talento"
+    ],
+    "display": "¡Tienes mucho talento!",
+    "wordMeaning": "talento 是阳性单数名词，用 mucho；tener talento 表示有天赋。",
+    "grammar": "talento 是阳性单数名词，用 mucho；tener talento 表示有天赋。",
+    "context": "你很有天赋！",
+    "explanation": [
+      "意思是“你很有天赋”。",
+      "talento 是阳性单数名词，用 mucho；tener talento 表示有天赋。"
+    ]
+  }
+]);
+  const practiceCoverage={
+  "policy": "保留有完整表达价值的每次出现；相同表达不按文字去重；跳过单独简单回应、单词释义和数量回答。",
+  "legacyQuestionCount": 23,
+  "units": [
+    {
+      "scene": "order",
+      "line": 0,
+      "part": 0,
+      "es": "¡Buenos días!",
+      "questionId": "morning"
+    },
+    {
+      "scene": "order",
+      "line": 1,
+      "part": 0,
+      "es": "¡Buenos días!",
+      "questionId": "cafe-extra-order-01-0"
+    },
+    {
+      "scene": "order",
+      "line": 2,
+      "part": 0,
+      "es": "¡Bienvenida!",
+      "questionId": "cafe-extra-order-02-0"
+    },
+    {
+      "scene": "order",
+      "line": 3,
+      "part": 0,
+      "es": "¿Qué tal?",
+      "questionId": "cafe-extra-order-03-0"
+    },
+    {
+      "scene": "order",
+      "line": 4,
+      "part": 0,
+      "es": "Muy bien, gracias.",
+      "questionId": "well"
+    },
+    {
+      "scene": "order",
+      "line": 5,
+      "part": 0,
+      "es": "¿Me pones un café, por favor?",
+      "questionId": "cafe-extra-order-05-0"
+    },
+    {
+      "scene": "order",
+      "line": 6,
+      "part": 0,
+      "es": "Tenemos café americano, capuchino y café con leche.",
+      "questionId": "cafe-extra-order-06-0"
+    },
+    {
+      "scene": "order",
+      "line": 7,
+      "part": 0,
+      "es": "¿Qué te apetece?",
+      "questionId": "cafe-extra-order-07-0"
+    },
+    {
+      "scene": "order",
+      "line": 8,
+      "part": 0,
+      "es": "Un café con leche, por favor.",
+      "questionId": "coffee"
+    },
+    {
+      "scene": "order",
+      "line": 9,
+      "part": 0,
+      "es": "También tenemos rollos de canela recién hechos.",
+      "questionId": "cafe-extra-order-09-0"
+    },
+    {
+      "scene": "order",
+      "line": 10,
+      "part": 0,
+      "es": "¿Quieres uno?",
+      "questionId": "cafe-extra-order-10-0"
+    },
+    {
+      "scene": "order",
+      "line": 11,
+      "part": 0,
+      "es": "¿Cuánto cuesta el rollo de canela?",
+      "questionId": "price"
+    },
+    {
+      "scene": "order",
+      "line": 12,
+      "part": 0,
+      "es": "El rollo cuesta cuatro euros.",
+      "questionId": "cafe-extra-order-12-0"
+    },
+    {
+      "scene": "order",
+      "line": 13,
+      "part": 0,
+      "es": "Y el café con leche, tres euros con cincuenta.",
+      "questionId": "cafe-extra-order-13-0"
+    },
+    {
+      "scene": "order",
+      "line": 14,
+      "part": 0,
+      "es": "Vale, pues un rollo también.",
+      "questionId": "cafe-extra-order-14-0"
+    },
+    {
+      "scene": "order",
+      "line": 15,
+      "part": 0,
+      "es": "Son siete euros con cincuenta en total.",
+      "questionId": "cafe-extra-order-15-0"
+    },
+    {
+      "scene": "order",
+      "line": 16,
+      "part": 0,
+      "es": "¿Para tomar aquí o para llevar?",
+      "questionId": "cafe-extra-order-16-0"
+    },
+    {
+      "scene": "order",
+      "line": 17,
+      "part": 0,
+      "es": "Para tomar aquí.",
+      "questionId": "here"
+    },
+    {
+      "scene": "order",
+      "line": 18,
+      "part": 0,
+      "es": "Hace mucho frío fuera.",
+      "questionId": "cold"
+    },
+    {
+      "scene": "order",
+      "line": 19,
+      "part": 0,
+      "es": "Quiero sentarme junto a la ventana.",
+      "questionId": "cafe-extra-order-19-0"
+    },
+    {
+      "scene": "order",
+      "line": 20,
+      "part": 0,
+      "es": "Allí da el sol.",
+      "questionId": "cafe-extra-order-20-0"
+    },
+    {
+      "scene": "order",
+      "line": 22,
+      "part": 0,
+      "es": "Puedes pagar en efectivo o con tarjeta.",
+      "questionId": "cafe-extra-order-22-0"
+    },
+    {
+      "scene": "order",
+      "line": 23,
+      "part": 0,
+      "es": "¿Aceptáis Mastercard?",
+      "questionId": "card"
+    },
+    {
+      "scene": "order",
+      "line": 27,
+      "part": 0,
+      "es": "Siéntate donde quieras.",
+      "questionId": "cafe-extra-order-27-0"
+    },
+    {
+      "scene": "order",
+      "line": 28,
+      "part": 0,
+      "es": "Ahora te lo llevo.",
+      "questionId": "cafe-extra-order-28-0"
+    },
+    {
+      "scene": "order",
+      "line": 30,
+      "part": 0,
+      "es": "¡Qué amable!",
+      "questionId": "thanks"
+    },
+    {
+      "scene": "coffee",
+      "line": 0,
+      "part": 0,
+      "es": "Aquí tienes tu café y tu rollo de canela.",
+      "questionId": "cafe-extra-coffee-00-0"
+    },
+    {
+      "scene": "coffee",
+      "line": 1,
+      "part": 0,
+      "es": "¡Que aproveche!",
+      "questionId": "cafe-extra-coffee-01-0"
+    },
+    {
+      "scene": "coffee",
+      "line": 2,
+      "part": 0,
+      "es": "¡Qué bien huele el café!",
+      "questionId": "cafe-extra-coffee-02-0"
+    },
+    {
+      "scene": "coffee",
+      "line": 3,
+      "part": 0,
+      "es": "¡El rollo está buenísimo!",
+      "questionId": "cafe-extra-coffee-03-0"
+    },
+    {
+      "scene": "coffee",
+      "line": 5,
+      "part": 0,
+      "es": "Lo he hecho yo esta mañana.",
+      "questionId": "cafe-extra-coffee-05-0"
+    },
+    {
+      "scene": "coffee",
+      "line": 6,
+      "part": 0,
+      "es": "¡Es la receta secreta de la casa!",
+      "questionId": "cafe-extra-coffee-06-0"
+    },
+    {
+      "scene": "meet",
+      "line": 0,
+      "part": 0,
+      "es": "Me llamo Jasmine.",
+      "questionId": "name"
+    },
+    {
+      "scene": "meet",
+      "line": 1,
+      "part": 0,
+      "es": "¿Y tú?",
+      "questionId": "cafe-extra-meet-01-0"
+    },
+    {
+      "scene": "meet",
+      "line": 2,
+      "part": 0,
+      "es": "¿Cómo te llamas?",
+      "questionId": "your-name"
+    },
+    {
+      "scene": "meet",
+      "line": 3,
+      "part": 0,
+      "es": "Soy Wendy.",
+      "questionId": "cafe-extra-meet-03-0"
+    },
+    {
+      "scene": "meet",
+      "line": 4,
+      "part": 0,
+      "es": "Encantada.",
+      "questionId": "pleased"
+    },
+    {
+      "scene": "meet",
+      "line": 5,
+      "part": 0,
+      "es": "¿De dónde eres?",
+      "questionId": "from"
+    },
+    {
+      "scene": "meet",
+      "line": 6,
+      "part": 0,
+      "es": "Soy china, de Guangzhou.",
+      "questionId": "china"
+    },
+    {
+      "scene": "meet",
+      "line": 7,
+      "part": 0,
+      "es": "Yo soy española, de Barcelona.",
+      "questionId": "cafe-extra-meet-07-0"
+    },
+    {
+      "scene": "meet",
+      "line": 8,
+      "part": 0,
+      "es": "¿Estás aquí de vacaciones?",
+      "questionId": "holiday"
+    },
+    {
+      "scene": "meet",
+      "line": 9,
+      "part": 0,
+      "es": "¿Eres estudiante?",
+      "questionId": "student"
+    },
+    {
+      "scene": "meet",
+      "line": 10,
+      "part": 0,
+      "es": "No, estoy aquí por trabajo.",
+      "questionId": "work"
+    },
+    {
+      "scene": "meet",
+      "line": 11,
+      "part": 0,
+      "es": "¿A qué te dedicas?",
+      "questionId": "job"
+    },
+    {
+      "scene": "meet",
+      "line": 12,
+      "part": 0,
+      "es": "¿Cómo se dice “designer” en español?",
+      "questionId": "say"
+    },
+    {
+      "scene": "meet",
+      "line": 14,
+      "part": 0,
+      "es": "¿Puedes repetir, por favor?",
+      "questionId": "repeat"
+    },
+    {
+      "scene": "meet",
+      "line": 17,
+      "part": 0,
+      "es": "¡Gracias por enseñarme!",
+      "questionId": "cafe-extra-meet-17-0"
+    },
+    {
+      "scene": "meet",
+      "line": 18,
+      "part": 0,
+      "es": "Llevo tres meses aprendiendo español.",
+      "questionId": "months"
+    },
+    {
+      "scene": "meet",
+      "line": 19,
+      "part": 0,
+      "es": "Lo siento, no entiendo algunas palabras.",
+      "questionId": "understand"
+    },
+    {
+      "scene": "meet",
+      "line": 20,
+      "part": 0,
+      "es": "¿Solo tres meses?",
+      "questionId": "cafe-extra-meet-20-0"
+    },
+    {
+      "scene": "meet",
+      "line": 21,
+      "part": 0,
+      "es": "¡Hablas muy bien español!",
+      "questionId": "cafe-extra-meet-21-0"
+    },
+    {
+      "scene": "meet",
+      "line": 22,
+      "part": 0,
+      "es": "¡Tienes mucho talento!",
+      "questionId": "cafe-extra-meet-22-0"
+    },
+    {
+      "scene": "meet",
+      "line": 24,
+      "part": 0,
+      "es": "¿Qué significa “talento”?",
+      "questionId": "meaning"
+    },
+    {
+      "scene": "meet",
+      "line": 27,
+      "part": 0,
+      "es": "¡Me animas mucho!",
+      "questionId": "encourage"
+    }
+  ],
+  "excluded": [
+    {
+      "scene": "order",
+      "line": 21,
+      "es": "Claro.",
+      "reason": "简单确认"
+    },
+    {
+      "scene": "order",
+      "line": 24,
+      "es": "Sí, claro.",
+      "reason": "简单确认"
+    },
+    {
+      "scene": "order",
+      "line": 26,
+      "es": "Perfecto.",
+      "reason": "简单回应"
+    },
+    {
+      "scene": "order",
+      "line": 29,
+      "es": "¡Muchas gracias!",
+      "reason": "单独致谢"
+    },
+    {
+      "scene": "coffee",
+      "line": 4,
+      "es": "¡Gracias!",
+      "reason": "单独致谢"
+    },
+    {
+      "scene": "meet",
+      "line": 13,
+      "es": "Diseñadora.",
+      "reason": "单个词语释义"
+    },
+    {
+      "scene": "meet",
+      "line": 15,
+      "es": "Diseñadora.",
+      "reason": "单个词语跟读"
+    },
+    {
+      "scene": "meet",
+      "line": 16,
+      "es": "Diseñadora.",
+      "reason": "单个词语跟读"
+    },
+    {
+      "scene": "meet",
+      "line": 23,
+      "es": "Gracias.",
+      "reason": "单独致谢"
+    },
+    {
+      "scene": "meet",
+      "line": 25,
+      "es": "“Talent”, en inglés.",
+      "reason": "单个词语的英语释义"
+    },
+    {
+      "scene": "meet",
+      "line": 26,
+      "es": "¡Ah, gracias!",
+      "reason": "单独致谢"
+    }
+  ],
+  "supplementalQuestionIds": []
+};
+  return {id:'barcelona-cafe',title:'在巴塞罗那，聊起第一句西语',scenes,grammar,verbs,nouns,phrases,questions,practiceCoverage};
 });

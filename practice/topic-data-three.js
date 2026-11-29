@@ -2202,8 +2202,889 @@
         "意思是“那我们九点半见”。",
         "约几点见用 quedar a las…；九点半也可写作 9:30。"
       ]
+    },
+    {
+      "id": "call-extra-call-00-0",
+      "zh": "嗨，Jasmine。",
+      "answers": [
+        "Hola, Jasmine.",
+        "Buenas Jasmine"
+      ],
+      "hint": "{Hola}, {Jasmine}.",
+      "slots": [
+        "Hola",
+        "Jasmine"
+      ],
+      "display": "Hola, Jasmine.",
+      "wordMeaning": "hola 是见面或接电话时的常用招呼，可以接对方名字。",
+      "grammar": "hola 是见面或接电话时的常用招呼，可以接对方名字。",
+      "context": "嗨，Jasmine。",
+      "explanation": [
+        "意思是“嗨，Jasmine”。",
+        "hola 是见面或接电话时的常用招呼，可以接对方名字。"
+      ]
+    },
+    {
+      "id": "call-extra-call-07-0",
+      "zh": "在格拉西亚大道上。",
+      "answers": [
+        "En el paseo de Gracia.",
+        "Estoy en el paseo de Gracia",
+        "En Passeig de Gràcia",
+        "Estoy en Passeig de Gràcia"
+      ],
+      "hint": "{En} el paseo de {Gracia}.",
+      "slots": [
+        "En",
+        "Gracia"
+      ],
+      "display": "En el paseo de Gracia.",
+      "wordMeaning": "位置用 en；paseo de Gracia 是格拉西亚大道的名称。",
+      "grammar": "位置用 en；paseo de Gracia 是格拉西亚大道的名称。",
+      "context": "在格拉西亚大道上。",
+      "explanation": [
+        "意思是“在格拉西亚大道上”。",
+        "位置用 en；paseo de Gracia 是格拉西亚大道的名称。"
+      ]
+    },
+    {
+      "id": "call-extra-call-11-0",
+      "zh": "巴特罗之家、米拉之家和圣家堂。",
+      "answers": [
+        "La Casa Batlló, la Casa Milà y la Sagrada Familia.",
+        "Casa Batlló Casa Milà y Sagrada Familia",
+        "La Casa Batlló la Casa Milà y Sagrada Familia"
+      ],
+      "hint": "{La} Casa Batlló, la Casa Milà y la Sagrada {Familia}.",
+      "slots": [
+        "La",
+        "Familia"
+      ],
+      "display": "La Casa Batlló, la Casa Milà y la Sagrada Familia.",
+      "wordMeaning": "列举多个地方时，最后一项前用 y；景点名称前常带定冠词。",
+      "grammar": "列举多个地方时，最后一项前用 y；景点名称前常带定冠词。",
+      "context": "巴特罗之家、米拉之家和圣家堂。",
+      "explanation": [
+        "意思是“巴特罗之家、米拉之家和圣家堂”。",
+        "列举多个地方时，最后一项前用 y；景点名称前常带定冠词。"
+      ]
+    },
+    {
+      "id": "call-extra-call-12-0",
+      "zh": "这个安排真不错！",
+      "answers": [
+        "¡Qué buen plan!",
+        "Qué plan tan bueno",
+        "Es un buen plan"
+      ],
+      "hint": "¡{Qué} buen {plan}!",
+      "slots": [
+        "Qué",
+        "plan"
+      ],
+      "display": "¡Qué buen plan!",
+      "wordMeaning": "¡Qué + 名词短语! 用来感叹；buen 在阳性单数名词 plan 前使用。",
+      "grammar": "¡Qué + 名词短语! 用来感叹；buen 在阳性单数名词 plan 前使用。",
+      "context": "这个安排真不错！",
+      "explanation": [
+        "意思是“这个安排真不错”。",
+        "¡Qué + 名词短语! 用来感叹；buen 在阳性单数名词 plan 前使用。"
+      ]
+    },
+    {
+      "id": "call-extra-photo-07-0",
+      "zh": "参观愉快。",
+      "answers": [
+        "Disfruta de la visita.",
+        "Que disfrutes de la visita",
+        "Disfruta la visita"
+      ],
+      "hint": "{Disfruta} de la {visita}.",
+      "slots": [
+        "Disfruta",
+        "visita"
+      ],
+      "display": "Disfruta de la visita.",
+      "wordMeaning": "disfrutar de + 名词表示享受某事；disfruta 是对 tú 说的肯定命令式。",
+      "grammar": "disfrutar de + 名词表示享受某事；disfruta 是对 tú 说的肯定命令式。",
+      "context": "参观愉快。",
+      "explanation": [
+        "意思是“参观愉快”。",
+        "disfrutar de + 名词表示享受某事；disfruta 是对 tú 说的肯定命令式。"
+      ]
+    },
+    {
+      "id": "call-extra-messages-00-0",
+      "zh": "Clara，看看这几张巴特罗之家的照片。",
+      "answers": [
+        "Clara, mira estas fotos de la Casa Batlló.",
+        "Mira estas fotos de la Casa Batlló",
+        "Clara mira las fotos de la Casa Batlló"
+      ],
+      "hint": "{Clara}, mira estas fotos de la Casa {Batlló}.",
+      "slots": [
+        "Clara",
+        "Batlló"
+      ],
+      "display": "Clara, mira estas fotos de la Casa Batlló.",
+      "wordMeaning": "estas fotos 为阴性复数；mira 表示“你看”。",
+      "grammar": "estas fotos 为阴性复数；mira 表示“你看”。",
+      "context": "Clara，看看这几张巴特罗之家的照片。",
+      "explanation": [
+        "意思是“Clara，看看这几张巴特罗之家的照片”。",
+        "estas fotos 为阴性复数；mira 表示“你看”。"
+      ]
+    },
+    {
+      "id": "call-extra-messages-01-0",
+      "zh": "这些照片拍得太棒了！",
+      "answers": [
+        "¡Son buenísimas!",
+        "Las fotos son buenísimas",
+        "Son muy buenas",
+        "Estas fotos son buenísimas"
+      ],
+      "hint": "¡{Son} {buenísimas}!",
+      "slots": [
+        "Son",
+        "buenísimas"
+      ],
+      "display": "¡Son buenísimas!",
+      "wordMeaning": "buenísimas 指 las fotos，所以用阴性复数，表示非常好。",
+      "grammar": "buenísimas 指 las fotos，所以用阴性复数，表示非常好。",
+      "context": "这些照片拍得太棒了！",
+      "explanation": [
+        "意思是“这些照片拍得太棒了”。",
+        "buenísimas 指 las fotos，所以用阴性复数，表示非常好。"
+      ]
+    },
+    {
+      "id": "call-extra-messages-03-0",
+      "zh": "那你现在在哪里？",
+      "answers": [
+        "¿Y ahora dónde estás?",
+        "Y dónde estás ahora",
+        "Dónde estás ahora",
+        "Ahora dónde estás"
+      ],
+      "hint": "¿{Y} ahora dónde {estás}?",
+      "slots": [
+        "Y",
+        "estás"
+      ],
+      "display": "¿Y ahora dónde estás?",
+      "wordMeaning": "ahora 表示现在；同样的问位置表达在新地点继续练习。",
+      "grammar": "ahora 表示现在；同样的问位置表达在新地点继续练习。",
+      "context": "那你现在在哪里？",
+      "explanation": [
+        "意思是“那你现在在哪里”。",
+        "ahora 表示现在；同样的问位置表达在新地点继续练习。"
+      ]
+    },
+    {
+      "id": "call-extra-messages-04-0",
+      "zh": "在米拉之家的屋顶上。",
+      "answers": [
+        "En la azotea de la Casa Milà.",
+        "Estoy en la azotea de la Casa Milà",
+        "En el tejado de la Casa Milà"
+      ],
+      "hint": "{En} la azotea de la Casa {Milà}.",
+      "slots": [
+        "En",
+        "Milà"
+      ],
+      "display": "En la azotea de la Casa Milà.",
+      "wordMeaning": "en 表示位置；azotea 是屋顶平台，de 表示所属。",
+      "grammar": "en 表示位置；azotea 是屋顶平台，de 表示所属。",
+      "context": "在米拉之家的屋顶上。",
+      "explanation": [
+        "意思是“在米拉之家的屋顶上”。",
+        "en 表示位置；azotea 是屋顶平台，de 表示所属。"
+      ]
+    },
+    {
+      "id": "call-extra-messages-05-0",
+      "zh": "那些是雕塑吗？",
+      "answers": [
+        "¿Son esculturas?",
+        "Son unas esculturas",
+        "Son esas esculturas"
+      ],
+      "hint": "¿{Son} {esculturas}?",
+      "slots": [
+        "Son",
+        "esculturas"
+      ],
+      "display": "¿Son esculturas?",
+      "wordMeaning": "esculturas 是复数，动词用 son；主语可以根据图片省略。",
+      "grammar": "esculturas 是复数，动词用 son；主语可以根据图片省略。",
+      "context": "那些是雕塑吗？",
+      "explanation": [
+        "意思是“那些是雕塑吗”。",
+        "esculturas 是复数，动词用 son；主语可以根据图片省略。"
+      ]
+    },
+    {
+      "id": "call-extra-messages-10-0",
+      "zh": "我也在等，不过是在等登机。",
+      "answers": [
+        "Yo también estoy esperando… pero para embarcar.",
+        "También estoy esperando pero para embarcar",
+        "Yo también estoy esperando pero para subir al avión"
+      ],
+      "hint": "{Yo} también estoy esperando… pero para {embarcar}.",
+      "slots": [
+        "Yo",
+        "embarcar"
+      ],
+      "display": "Yo también estoy esperando… pero para embarcar.",
+      "wordMeaning": "también 附和肯定内容；pero 转折，para embarcar 说明等待的目的。",
+      "grammar": "también 附和肯定内容；pero 转折，para embarcar 说明等待的目的。",
+      "context": "我也在等，不过是在等登机。",
+      "explanation": [
+        "意思是“我也在等，不过是在等登机”。",
+        "también 附和肯定内容；pero 转折，para embarcar 说明等待的目的。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-01-0",
+      "zh": "真想去看看！",
+      "answers": [
+        "¡Qué ganas de verla!",
+        "Tengo muchas ganas de verla",
+        "Tengo ganas de verla",
+        "Qué ganas tengo de verla"
+      ],
+      "hint": "¡{Qué} ganas de {verla}!",
+      "slots": [
+        "Qué",
+        "verla"
+      ],
+      "display": "¡Qué ganas de verla!",
+      "wordMeaning": "tener ganas de + 动词原形表示很想做；verla 的 la 指圣家堂。",
+      "grammar": "tener ganas de + 动词原形表示很想做；verla 的 la 指圣家堂。",
+      "context": "真想去看看！",
+      "explanation": [
+        "意思是“真想去看看”。",
+        "tener ganas de + 动词原形表示很想做；verla 的 la 指圣家堂。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-02-0",
+      "zh": "这里阳光很好。",
+      "answers": [
+        "Aquí hace sol.",
+        "Hace sol aquí",
+        "Aquí está soleado"
+      ],
+      "hint": "{Aquí} hace {sol}.",
+      "slots": [
+        "Aquí",
+        "sol"
+      ],
+      "display": "Aquí hace sol.",
+      "wordMeaning": "hace sol 表示有太阳；aquí 表示这里。",
+      "grammar": "hace sol 表示有太阳；aquí 表示这里。",
+      "context": "这里阳光很好。",
+      "explanation": [
+        "意思是“这里阳光很好”。",
+        "hace sol 表示有太阳；aquí 表示这里。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-02-1",
+      "zh": "人很多，不过建筑外观真的很震撼。",
+      "answers": [
+        "Hay mucha gente, pero la fachada es impresionante.",
+        "Hay mucha gente pero la fachada es espectacular",
+        "Hay mucha gente pero la fachada es muy impresionante"
+      ],
+      "hint": "{Hay} mucha gente, pero la fachada es {impresionante}.",
+      "slots": [
+        "Hay",
+        "impresionante"
+      ],
+      "display": "Hay mucha gente, pero la fachada es impresionante.",
+      "wordMeaning": "gente 是阴性单数，用 mucha；pero 表示转折。",
+      "grammar": "gente 是阴性单数，用 mucha；pero 表示转折。",
+      "context": "人很多，不过建筑外观真的很震撼。",
+      "explanation": [
+        "意思是“人很多，不过建筑外观真的很震撼”。",
+        "gente 是阴性单数，用 mucha；pero 表示转折。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-05-0",
+      "zh": "在酒店餐厅怎么样？",
+      "answers": [
+        "¿En el restaurante del hotel?",
+        "Qué tal en el restaurante del hotel",
+        "Cenamos en el restaurante del hotel"
+      ],
+      "hint": "¿{En} el restaurante del {hotel}?",
+      "slots": [
+        "En",
+        "hotel"
+      ],
+      "display": "¿En el restaurante del hotel?",
+      "wordMeaning": "del = de + el；省略了已知的 cenamos，仍能表达完整的约见建议。",
+      "grammar": "del = de + el；省略了已知的 cenamos，仍能表达完整的约见建议。",
+      "context": "在酒店餐厅怎么样？",
+      "explanation": [
+        "意思是“在酒店餐厅怎么样”。",
+        "del = de + el；省略了已知的 cenamos，仍能表达完整的约见建议。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-06-0",
+      "zh": "我觉得可以。",
+      "answers": [
+        "Me parece bien.",
+        "Me parece una buena idea",
+        "Me parece perfecto"
+      ],
+      "hint": "{Me} parece {bien}.",
+      "slots": [
+        "Me",
+        "bien"
+      ],
+      "display": "Me parece bien.",
+      "wordMeaning": "Me parece bien 是表达赞同的完整句式；parece 来自 parecer。",
+      "grammar": "Me parece bien 是表达赞同的完整句式；parece 来自 parecer。",
+      "context": "我觉得可以。",
+      "explanation": [
+        "意思是“我觉得可以”。",
+        "Me parece bien 是表达赞同的完整句式；parece 来自 parecer。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-07-1",
+      "zh": "我想先洗个澡。",
+      "answers": [
+        "Quiero ducharme primero.",
+        "Primero quiero ducharme",
+        "Me quiero duchar primero",
+        "Quiero darme una ducha primero"
+      ],
+      "hint": "{Quiero} ducharme {primero}.",
+      "slots": [
+        "Quiero",
+        "primero"
+      ],
+      "display": "Quiero ducharme primero.",
+      "wordMeaning": "ducharme 是 duchar + me；也可以把 me 放在 quiero 前面。",
+      "grammar": "ducharme 是 duchar + me；也可以把 me 放在 quiero 前面。",
+      "context": "我想先洗个澡。",
+      "explanation": [
+        "意思是“我想先洗个澡”。",
+        "ducharme 是 duchar + me；也可以把 me 放在 quiero 前面。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-09-0",
+      "zh": "我到了告诉你。",
+      "answers": [
+        "Te aviso cuando llegue.",
+        "Cuando llegue te aviso",
+        "Te avisaré cuando llegue",
+        "Cuando llegue te avisaré"
+      ],
+      "hint": "{Te} aviso cuando {llegue}.",
+      "slots": [
+        "Te",
+        "llegue"
+      ],
+      "display": "Te aviso cuando llegue.",
+      "wordMeaning": "cuando 指尚未发生的将来，llegue 用现在虚拟式；te aviso 表示告诉你。",
+      "grammar": "cuando 指尚未发生的将来，llegue 用现在虚拟式；te aviso 表示告诉你。",
+      "context": "我到了告诉你。",
+      "explanation": [
+        "意思是“我到了告诉你”。",
+        "cuando 指尚未发生的将来，llegue 用现在虚拟式；te aviso 表示告诉你。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-10-0",
+      "zh": "一路顺风！",
+      "answers": [
+        "¡Buen viaje!",
+        "Que tengas buen viaje",
+        "Que tengas un buen viaje"
+      ],
+      "hint": "¡{Buen} {viaje}!",
+      "slots": [
+        "Buen",
+        "viaje"
+      ],
+      "display": "¡Buen viaje!",
+      "wordMeaning": "buen viaje 是出发前的常用祝愿，也可以说 Que tengas buen viaje。",
+      "grammar": "buen viaje 是出发前的常用祝愿，也可以说 Que tengas buen viaje。",
+      "context": "一路顺风！",
+      "explanation": [
+        "意思是“一路顺风”。",
+        "buen viaje 是出发前的常用祝愿，也可以说 Que tengas buen viaje。"
+      ]
+    },
+    {
+      "id": "call-extra-dinner-11-0",
+      "zh": "今晚见！",
+      "answers": [
+        "¡Nos vemos esta noche!",
+        "Nos vemos por la noche",
+        "Hasta esta noche"
+      ],
+      "hint": "¡{Nos} vemos esta {noche}!",
+      "slots": [
+        "Nos",
+        "noche"
+      ],
+      "display": "¡Nos vemos esta noche!",
+      "wordMeaning": "nos vemos 是常用告别与约见说法；esta noche 表示今晚。",
+      "grammar": "nos vemos 是常用告别与约见说法；esta noche 表示今晚。",
+      "context": "今晚见！",
+      "explanation": [
+        "意思是“今晚见”。",
+        "nos vemos 是常用告别与约见说法；esta noche 表示今晚。"
+      ]
     }
   ],
   "nounNoteTitle": "照片、游客与物主形式",
-  "nounNote": "la foto 来自 la fotografía，虽然以 -o 结尾，仍是阴性；el turista / la turista 通过冠词区分性别；mi foto / mis fotos 的变化取决于物品数量。"
+  "nounNote": "la foto 来自 la fotografía，虽然以 -o 结尾，仍是阴性；el turista / la turista 通过冠词区分性别；mi foto / mis fotos 的变化取决于物品数量。",
+  "practiceCoverage": {
+    "policy": "保留有完整表达价值的每次出现；相同表达不按文字去重；跳过单独简单回应、单词释义和数量回答。",
+    "legacyQuestionCount": 40,
+    "units": [
+      {
+        "scene": "call",
+        "line": 0,
+        "part": 0,
+        "es": "Hola, Jasmine.",
+        "questionId": "call-extra-call-00-0"
+      },
+      {
+        "scene": "call",
+        "line": 0,
+        "part": 1,
+        "es": "Mi vuelo lleva retraso.",
+        "questionId": "call-delay"
+      },
+      {
+        "scene": "call",
+        "line": 1,
+        "part": 0,
+        "es": "¿Qué pasa?",
+        "questionId": "call-happened"
+      },
+      {
+        "scene": "call",
+        "line": 2,
+        "part": 0,
+        "es": "En Londres hace mucho viento.",
+        "questionId": "call-wind"
+      },
+      {
+        "scene": "call",
+        "line": 2,
+        "part": 1,
+        "es": "Está lloviendo.",
+        "questionId": "call-rain"
+      },
+      {
+        "scene": "call",
+        "line": 3,
+        "part": 0,
+        "es": "¿Cuánto retraso lleva?",
+        "questionId": "call-delay-time"
+      },
+      {
+        "scene": "call",
+        "line": 4,
+        "part": 0,
+        "es": "De momento, unas tres horas.",
+        "questionId": "call-three-hours"
+      },
+      {
+        "scene": "call",
+        "line": 4,
+        "part": 1,
+        "es": "Creo que no llego hasta esta noche.",
+        "questionId": "call-tonight-arrival"
+      },
+      {
+        "scene": "call",
+        "line": 5,
+        "part": 0,
+        "es": "No te preocupes.",
+        "questionId": "call-worry"
+      },
+      {
+        "scene": "call",
+        "line": 5,
+        "part": 1,
+        "es": "Cuando llegues, cenamos juntas.",
+        "questionId": "call-dinner-together"
+      },
+      {
+        "scene": "call",
+        "line": 6,
+        "part": 0,
+        "es": "¿Dónde estás tú?",
+        "questionId": "call-where"
+      },
+      {
+        "scene": "call",
+        "line": 7,
+        "part": 0,
+        "es": "En el paseo de Gracia.",
+        "questionId": "call-extra-call-07-0"
+      },
+      {
+        "scene": "call",
+        "line": 7,
+        "part": 1,
+        "es": "Voy andando a la Casa Batlló.",
+        "questionId": "call-walk"
+      },
+      {
+        "scene": "call",
+        "line": 8,
+        "part": 0,
+        "es": "¿Cuántos sitios quieres ver hoy?",
+        "questionId": "call-how-many"
+      },
+      {
+        "scene": "call",
+        "line": 10,
+        "part": 0,
+        "es": "¿Cuáles?",
+        "questionId": "call-which-ones"
+      },
+      {
+        "scene": "call",
+        "line": 11,
+        "part": 0,
+        "es": "La Casa Batlló, la Casa Milà y la Sagrada Familia.",
+        "questionId": "call-extra-call-11-0"
+      },
+      {
+        "scene": "call",
+        "line": 12,
+        "part": 0,
+        "es": "¡Qué buen plan!",
+        "questionId": "call-extra-call-12-0"
+      },
+      {
+        "scene": "call",
+        "line": 12,
+        "part": 1,
+        "es": "Mándame alguna foto.",
+        "questionId": "call-send-photo"
+      },
+      {
+        "scene": "call",
+        "line": 13,
+        "part": 0,
+        "es": "Te escribo luego.",
+        "questionId": "call-message-later"
+      },
+      {
+        "scene": "photo",
+        "line": 0,
+        "part": 0,
+        "es": "Perdona, ¿me puedes hacer una foto?",
+        "questionId": "call-take-photo"
+      },
+      {
+        "scene": "photo",
+        "line": 1,
+        "part": 0,
+        "es": "¿Con este móvil?",
+        "questionId": "call-this-phone"
+      },
+      {
+        "scene": "photo",
+        "line": 3,
+        "part": 0,
+        "es": "¿Cuántas te hago?",
+        "questionId": "call-how-many-photos"
+      },
+      {
+        "scene": "photo",
+        "line": 4,
+        "part": 0,
+        "es": "Dos o tres, por favor.",
+        "questionId": "call-two-three"
+      },
+      {
+        "scene": "photo",
+        "line": 5,
+        "part": 0,
+        "es": "¿Te gustan estas?",
+        "questionId": "call-like-these"
+      },
+      {
+        "scene": "photo",
+        "line": 6,
+        "part": 0,
+        "es": "Esta me encanta.",
+        "questionId": "call-love-one"
+      },
+      {
+        "scene": "photo",
+        "line": 6,
+        "part": 1,
+        "es": "Se ve muy bien la fachada.",
+        "questionId": "call-facade-photo"
+      },
+      {
+        "scene": "photo",
+        "line": 7,
+        "part": 0,
+        "es": "Disfruta de la visita.",
+        "questionId": "call-extra-photo-07-0"
+      },
+      {
+        "scene": "messages",
+        "line": 0,
+        "part": 0,
+        "es": "Clara, mira estas fotos de la Casa Batlló.",
+        "questionId": "call-extra-messages-00-0"
+      },
+      {
+        "scene": "messages",
+        "line": 1,
+        "part": 0,
+        "es": "¡Son buenísimas!",
+        "questionId": "call-extra-messages-01-0"
+      },
+      {
+        "scene": "messages",
+        "line": 1,
+        "part": 1,
+        "es": "¿Cómo es por dentro?",
+        "questionId": "call-inside"
+      },
+      {
+        "scene": "messages",
+        "line": 2,
+        "part": 0,
+        "es": "Es muy colorida.",
+        "questionId": "call-colourful"
+      },
+      {
+        "scene": "messages",
+        "line": 2,
+        "part": 1,
+        "es": "Hay mucha luz.",
+        "questionId": "call-light"
+      },
+      {
+        "scene": "messages",
+        "line": 3,
+        "part": 0,
+        "es": "¿Y ahora dónde estás?",
+        "questionId": "call-extra-messages-03-0"
+      },
+      {
+        "scene": "messages",
+        "line": 4,
+        "part": 0,
+        "es": "En la azotea de la Casa Milà.",
+        "questionId": "call-extra-messages-04-0"
+      },
+      {
+        "scene": "messages",
+        "line": 4,
+        "part": 1,
+        "es": "Mira esto.",
+        "questionId": "call-look-this"
+      },
+      {
+        "scene": "messages",
+        "line": 5,
+        "part": 0,
+        "es": "¿Son esculturas?",
+        "questionId": "call-extra-messages-05-0"
+      },
+      {
+        "scene": "messages",
+        "line": 6,
+        "part": 0,
+        "es": "Son unas chimeneas.",
+        "questionId": "call-chimneys"
+      },
+      {
+        "scene": "messages",
+        "line": 6,
+        "part": 1,
+        "es": "Parecen esculturas.",
+        "questionId": "call-sculptures"
+      },
+      {
+        "scene": "messages",
+        "line": 7,
+        "part": 0,
+        "es": "¿Cuál de las dos casas te gusta más?",
+        "questionId": "call-prefer-house"
+      },
+      {
+        "scene": "messages",
+        "line": 8,
+        "part": 0,
+        "es": "Para mí, es la más bonita.",
+        "questionId": "call-prettiest"
+      },
+      {
+        "scene": "messages",
+        "line": 9,
+        "part": 0,
+        "es": "Hay muchos turistas.",
+        "questionId": "call-tourists"
+      },
+      {
+        "scene": "messages",
+        "line": 9,
+        "part": 1,
+        "es": "Tengo que esperar para hacer una foto.",
+        "questionId": "call-must-wait"
+      },
+      {
+        "scene": "messages",
+        "line": 10,
+        "part": 0,
+        "es": "Yo también estoy esperando… pero para embarcar.",
+        "questionId": "call-extra-messages-10-0"
+      },
+      {
+        "scene": "dinner",
+        "line": 0,
+        "part": 0,
+        "es": "Ya estoy delante de la Sagrada Familia.",
+        "questionId": "call-in-front"
+      },
+      {
+        "scene": "dinner",
+        "line": 1,
+        "part": 0,
+        "es": "¡Qué ganas de verla!",
+        "questionId": "call-extra-dinner-01-0"
+      },
+      {
+        "scene": "dinner",
+        "line": 1,
+        "part": 1,
+        "es": "Yo ya estoy en la puerta de embarque.",
+        "questionId": "call-gate"
+      },
+      {
+        "scene": "dinner",
+        "line": 2,
+        "part": 0,
+        "es": "Aquí hace sol.",
+        "questionId": "call-extra-dinner-02-0"
+      },
+      {
+        "scene": "dinner",
+        "line": 2,
+        "part": 1,
+        "es": "Hay mucha gente, pero la fachada es impresionante.",
+        "questionId": "call-extra-dinner-02-1"
+      },
+      {
+        "scene": "dinner",
+        "line": 3,
+        "part": 0,
+        "es": "Si todo va bien, llego al hotel sobre las nueve.",
+        "questionId": "call-arrival-nine"
+      },
+      {
+        "scene": "dinner",
+        "line": 4,
+        "part": 0,
+        "es": "¿Dónde cenamos?",
+        "questionId": "call-where-dinner"
+      },
+      {
+        "scene": "dinner",
+        "line": 5,
+        "part": 0,
+        "es": "¿En el restaurante del hotel?",
+        "questionId": "call-extra-dinner-05-0"
+      },
+      {
+        "scene": "dinner",
+        "line": 6,
+        "part": 0,
+        "es": "Me parece bien.",
+        "questionId": "call-extra-dinner-06-0"
+      },
+      {
+        "scene": "dinner",
+        "line": 6,
+        "part": 1,
+        "es": "No quiero cenar sola.",
+        "questionId": "call-dinner-alone"
+      },
+      {
+        "scene": "dinner",
+        "line": 7,
+        "part": 0,
+        "es": "Yo tampoco.",
+        "questionId": "call-neither"
+      },
+      {
+        "scene": "dinner",
+        "line": 7,
+        "part": 1,
+        "es": "Quiero ducharme primero.",
+        "questionId": "call-extra-dinner-07-1"
+      },
+      {
+        "scene": "dinner",
+        "line": 8,
+        "part": 0,
+        "es": "¿Quedamos a las nueve y media?",
+        "questionId": "call-meet-time"
+      },
+      {
+        "scene": "dinner",
+        "line": 9,
+        "part": 0,
+        "es": "Te aviso cuando llegue.",
+        "questionId": "call-extra-dinner-09-0"
+      },
+      {
+        "scene": "dinner",
+        "line": 10,
+        "part": 0,
+        "es": "¡Buen viaje!",
+        "questionId": "call-extra-dinner-10-0"
+      },
+      {
+        "scene": "dinner",
+        "line": 11,
+        "part": 0,
+        "es": "¡Nos vemos esta noche!",
+        "questionId": "call-extra-dinner-11-0"
+      }
+    ],
+    "excluded": [
+      {
+        "scene": "call",
+        "line": 9,
+        "es": "Tres.",
+        "reason": "单独的数量回答"
+      },
+      {
+        "scene": "photo",
+        "line": 2,
+        "es": "Sí, gracias.",
+        "reason": "简单确认与致谢"
+      }
+    ],
+    "supplementalQuestionIds": [
+      "call-also-wait"
+    ]
+  }
 });
