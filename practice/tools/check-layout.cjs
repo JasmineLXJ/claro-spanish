@@ -2,7 +2,7 @@
    PLAYWRIGHT_MODULE=/path/to/playwright CHROME_EXECUTABLE=/path/to/chrome node tools/check-layout.cjs */
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
-const base=process.env.LAYOUT_URL||'http://127.0.0.1:8766/?v=2.7.1';
+const base=process.env.LAYOUT_URL||'http://127.0.0.1:8766/?v=2.8.0';
 const out=process.env.LAYOUT_SCREENSHOTS||path.resolve(__dirname,'../../../../.claro-practice-artifacts/layout-2026-11-29');
 (async()=>{
  fs.mkdirSync(out,{recursive:true});

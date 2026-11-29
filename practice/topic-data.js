@@ -133,10 +133,40 @@
     "冠词与阴阳性",
     "un café / una ventana / el rollo / la receta",
     [
-      "阳性：el / un；阴性：la / una。",
-      "复数：los / unos；las / unas。",
-      "名词连同冠词记：la leche（阴性）。"
-    ]
+      "冠词要跟着名词的阴阳性和单复数一起变化。",
+      "定冠词 el / la 等用于特指；不定冠词 un / una 等表示“一个／一些”。",
+      "名词连同冠词记：la leche（阴性单数）。"
+    ],
+    {
+      "kind": "articles",
+      "headers": [
+        "形式",
+        "定冠词",
+        "不定冠词"
+      ],
+      "rows": [
+        [
+          "阳性单数",
+          "el",
+          "un"
+        ],
+        [
+          "阴性单数",
+          "la",
+          "una"
+        ],
+        [
+          "阳性复数",
+          "los",
+          "unos"
+        ],
+        [
+          "阴性复数",
+          "las",
+          "unas"
+        ]
+      ]
+    }
   ],
   [
     "代指与省略",
@@ -148,12 +178,81 @@
     ]
   ],
   [
-    "天气与味道",
-    "Hace frío. / El rollo está buenísimo.",
+    "怎么描述天气",
+    "¿Qué tiempo hace? — Hace frío.",
     [
-      "hace frío = 天气冷。",
-      "está bueno = 好吃；buenísimo = 特别好吃。",
-      "¡Qué bien huele! = 闻起来真香！"
+      "问天气用 ¿Qué tiempo hace?（天气怎么样？），这里的 tiempo 指天气。",
+      "天气表达中的 hacer 是无人称用法，没有“我／你”这样的主语，所以现在时用第三人称单数 hace。",
+      "frío、calor、viento 是名词，用 hace + 名词；下雨、下雪则用动词 llueve、nieva。"
+    ],
+    {
+      "kind": "weather",
+      "headers": [
+        "西语表达",
+        "中文意思",
+        "结构"
+      ],
+      "rows": [
+        [
+          "Hace frío.",
+          "天气冷。",
+          "hace + 名词"
+        ],
+        [
+          "Hace calor.",
+          "天气热。",
+          "hace + 名词"
+        ],
+        [
+          "Hace mucho calor.",
+          "天气很热。",
+          "hace + mucho + 名词"
+        ],
+        [
+          "Hace viento.",
+          "刮风／有风。",
+          "hace + 名词"
+        ],
+        [
+          "Hace sol.",
+          "有太阳／阳光明媚。",
+          "hace + 名词"
+        ],
+        [
+          "Llueve.",
+          "下雨。",
+          "llover 的第三人称单数"
+        ],
+        [
+          "Está lloviendo.",
+          "正在下雨。",
+          "estar + 动名词"
+        ],
+        [
+          "Nieva.",
+          "下雪。",
+          "nevar 的第三人称单数"
+        ],
+        [
+          "Está nublado.",
+          "阴天／多云。",
+          "estar + 形容词"
+        ],
+        [
+          "Hay niebla.",
+          "有雾。",
+          "hay + 名词"
+        ]
+      ],
+      "note": "说“我觉得冷／热”用 Tengo frío. / Tengo calor.，用 tener 描述人的感受。"
+    }
+  ],
+  [
+    "描述食物的味道",
+    "El rollo está buenísimo. / ¡Qué bien huele el café!",
+    [
+      "形容吃起来怎么样用 estar + 形容词：está bueno = 好吃；buenísimo = 特别好吃。",
+      "形容闻起来怎么样用 oler：huele bien = 闻起来很香；¡Qué bien huele! = 闻起来真香！"
     ]
   ],
   [
@@ -172,14 +271,6 @@
       "llevar + 时间 + 动名词：持续到现在。",
       "aprendiendo 来自 aprender（学习）。",
       "tres meses = 三个月。"
-    ]
-  ],
-  [
-    "遇到生词怎么问",
-    "¿Cómo se dice “designer” en español? / ¿Qué significa “talento”?",
-    [
-      "¿Cómo se dice X en español?：X 用西语怎么说？",
-      "¿Qué significa X?：X 是什么意思？"
     ]
   ]
 ];
