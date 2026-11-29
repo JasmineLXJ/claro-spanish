@@ -181,9 +181,9 @@
     "怎么描述天气",
     "¿Qué tiempo hace? — Hace frío.",
     [
-      "问天气用 ¿Qué tiempo hace?（天气怎么样？），这里的 tiempo 指天气。",
-      "天气表达中的 hacer 是无人称用法，没有“我／你”这样的主语，所以现在时用第三人称单数 hace。",
-      "frío、calor、viento 是名词，用 hace + 名词；下雨、下雪则用动词 llueve、nieva。"
+      "问天气：¿Qué tiempo hace?；tiempo 指某时刻的天气，clima 指多年的气候规律。",
+      "谈天气时 hacer 无人称，第三人称单数 hace 后接 calor / frío / viento / sol。",
+      "nublado 是形容词，nubes 是名词；ser / estar 不能简单归为“永久／暂时”。"
     ],
     {
       "kind": "weather",
@@ -219,9 +219,29 @@
           "hace + 名词"
         ],
         [
+          "El cielo está nublado.",
+          "天空阴沉／多云。",
+          "estar + 形容词"
+        ],
+        [
+          "Hay muchas nubes.",
+          "有很多云。",
+          "hay + 名词"
+        ],
+        [
+          "Hay niebla.",
+          "有雾。",
+          "hay + 名词"
+        ],
+        [
+          "Hay nieve.",
+          "有雪／积雪。",
+          "hay + 名词"
+        ],
+        [
           "Llueve.",
-          "下雨。",
-          "llover 的第三人称单数"
+          "下雨了。",
+          "llover → llueve"
         ],
         [
           "Está lloviendo.",
@@ -230,21 +250,16 @@
         ],
         [
           "Nieva.",
-          "下雪。",
-          "nevar 的第三人称单数"
+          "下雪了。",
+          "nevar → nieva"
         ],
         [
-          "Está nublado.",
-          "阴天／多云。",
-          "estar + 形容词"
-        ],
-        [
-          "Hay niebla.",
-          "有雾。",
-          "hay + 名词"
+          "Está nevando.",
+          "正在下雪。",
+          "estar + 动名词"
         ]
       ],
-      "note": "说“我觉得冷／热”用 Tengo frío. / Tengo calor.，用 tener 描述人的感受。"
+      "note": "Nieva 描述下雪；Hay nieve 表示有雪，不一定正在下。强调“正在下雪”用 Está nevando。说自己冷／热用 Tengo frío / Tengo calor。"
     }
   ],
   [

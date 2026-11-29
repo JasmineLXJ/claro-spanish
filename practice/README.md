@@ -164,3 +164,7 @@ html {}
 当前验证：58 项自动检查通过；8 组实际 Chrome 跨组交互检查通过，覆盖五个栏目与 320 / 390 / 768 / 1101 / 1440px 宽度。截图由浏览器实际渲染生成。
 
 新增界面选择器仅用于右上角下拉：`.lesson-switcher`、`.lesson-switcher select`、`.lesson-switcher svg`、`#lesson-choice`。其他页面继续使用统一模板中的现有选择器。
+
+## 3.0.1 第一组天气笔记补充
+
+整合“怎么描述天气”的已有对照表：明确 hace + calor / frío / viento / sol、estar + nublado、hay + nubes / nieve / niebla，以及 llover → llueve、nevar → nieva。补充 El cielo está nublado、Hay muchas nubes、Hay nieve 和 Está nevando；区分时间天气 tiempo 与多年气候规律 clima、形容词 nublado 与名词 nubes，以及下雪和有雪。说明 ser / estar 不能简单归为永久／暂时。内容沿用原来的三个短要点、表格和补充说明，自动纳入第一组搜索。
