@@ -4,7 +4,7 @@ const SCROLL_KEY='claro-learn-pages-scroll';
 const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const behavior=()=>reduced()?'instant':'smooth';
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function mount(root,{pages,current}){
+function mount(root,{pages,current,scrollKey=SCROLL_KEY}){
  const controller=new AbortController(),signal=controller.signal;
  const panel=root.querySelector(`[data-learn-page="${current}"]`),pageList=root.querySelector('.page-list-scroll');
  const outline=root.querySelector('.outline-scroll'),sheet=root.querySelector('.learn-sheet'),sheetList=sheet.querySelector('.sheet-list');
@@ -15,7 +15,7 @@ function mount(root,{pages,current}){
  const listen=(el,type,fn,options={})=>el.addEventListener(type,fn,{...options,signal});
  const link=(h,mode)=>`<a href="#learn/${current}/${h.id}" data-section="${escape(h.id)}" ${mode==='sheet'?'data-sheet-link':''}>${escape(h.title)}</a>`;
  outline.innerHTML=headings.map(h=>link(h,'outline')).join('');
- const storeScroll=()=>{try{sessionStorage.setItem(SCROLL_KEY,String(pageList.scrollTop));}catch{}};
+ const storeScroll=()=>{try{sessionStorage.setItem(scrollKey,String(pageList.scrollTop));}catch{}};
  function keepVisible(container,entry,center=false){
   if(!entry)return;
   const box=container.getBoundingClientRect(),item=entry.getBoundingClientRect();
@@ -73,7 +73,7 @@ function mount(root,{pages,current}){
  listen(window,'scroll',schedule,{passive:true});listen(window,'resize',schedule);
  listen(pageList,'scroll',()=>{edges();storeScroll();},{passive:true});listen(panel,'toggle',schedule);
  const observer=new ResizeObserver(schedule);observer.observe(root);observer.observe(pageList);
- try{const previous=Number(sessionStorage.getItem(SCROLL_KEY));if(Number.isFinite(previous))pageList.scrollTop=previous;}catch{}
+ try{const previous=Number(sessionStorage.getItem(scrollKey));if(Number.isFinite(previous))pageList.scrollTop=previous;}catch{}
  keepVisible(pageList,pageList.querySelector('[aria-current="page"]'));edges();schedule();
  return ()=>{disposed=true;storeScroll();closeSheet();controller.abort();observer.disconnect();cancelAnimationFrame(frame);document.body.classList.remove('learn-sheet-open');};
 }

@@ -1,7 +1,7 @@
 (function(root,factory){if(typeof module==='object')module.exports=factory();else root.ClaroLessonCore=factory();})(typeof globalThis!=='undefined'?globalThis:this,function(){
 'use strict';
 const GROUP_SIZE=10,ANSWER_REVISION=1;
-const normalize=text=>String(text||'').normalize('NFC').toLocaleLowerCase('es').replace(/[áéíóúü]/g,c=>({á:'a',é:'e',í:'i',ó:'o',ú:'u',ü:'u'}[c])).replace(/[^a-z0-9ñ\s]/g,' ').replace(/\s+/g,' ').trim();
+const normalize=text=>String(text||'').normalize('NFC').toLocaleLowerCase('es').normalize('NFD').replace(/n\u0303/g,'ñ').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9ñ\s]/g,' ').replace(/\s+/g,' ').trim();
 const tokens=text=>[...String(text).normalize('NFC').matchAll(/[\p{L}\p{M}\d]+/gu)].map(m=>({word:m[0],key:normalize(m[0]),start:m.index,end:m.index+m[0].length}));
 // Sequence alignment counts each occurrence once, and only preserves words in the right order.
 function align(input,text){const a=normalize(input).split(' ').filter(Boolean),b=tokens(text),n=a.length,m=b.length,dp=Array.from({length:n+1},()=>Array(m+1).fill(0));for(let i=n;i>=0;i--)for(let j=m;j>=0;j--){if(i===n)dp[i][j]=m-j;else if(j===m)dp[i][j]=n-i;else dp[i][j]=a[i]===b[j].key?dp[i+1][j+1]:1+Math.min(dp[i+1][j+1],dp[i+1][j],dp[i][j+1]);}const matched=new Set();let i=0,j=0,extraAt=null;while(i<n||j<m){if(i<n&&j<m&&a[i]===b[j].key){matched.add(j);i++;j++;}else if(i<n&&j<m&&dp[i][j]===1+dp[i+1][j+1]){i++;j++;}else if(j<m&&dp[i][j]===1+dp[i][j+1])j++;else{extraAt=Math.max(0,j-1);i++;}}return {text,words:b,matched,cost:dp[0][0],extraAt};}
