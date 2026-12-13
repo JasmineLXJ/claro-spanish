@@ -16,7 +16,7 @@ const out=process.env.LESSONS_SCREENSHOTS||path.resolve(__dirname,'../../../../.
  const click=action=>page.locator(`#content [data-action="${action}"]`).click();
  const signature=()=>page.evaluate(()=>{const selectors=['body','#content','.lesson-section','.lesson-section summary','.es-line','.meaning-legend-item','.learn-layout','.learn-pages','.learn-outline'];return selectors.map(s=>{const el=document.querySelector(s),c=getComputedStyle(el);return [s,c.fontFamily,c.fontSize,c.color,c.backgroundColor,c.borderRadius,c.position,c.gridTemplateColumns];});});
  try{
-  await page.goto(base+'#test');assert.equal(await page.locator('#recall-answer').inputValue(),'Buenos');
+  await page.goto(base+'#test/sentences');assert.equal(await page.locator('#recall-answer').inputValue(),'Buenos');
   await select('2');assert.ok((await page.locator('.test-card h1').innerText()).includes('我要走了'));assert.equal(await page.locator('#recall-answer').inputValue(),'');
   await page.locator('#recall-answer').fill('Bueno me voy');await page.locator('#recall-form button[type=submit]').click();assert.ok((await page.locator('.feedback').innerText()).includes('独立回想出来了'));await click('next');await page.locator('#recall-answer').fill('Qué me recomiendas');
   const second=await read(KEY2);await select('1');assert.deepEqual((await read(KEY1)).quiz,first.quiz);assert.equal(await page.locator('#recall-answer').inputValue(),'Buenos');
